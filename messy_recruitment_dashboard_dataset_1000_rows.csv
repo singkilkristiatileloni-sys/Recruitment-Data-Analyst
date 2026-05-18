@@ -1,0 +1,1001 @@
+Application_ID,Candidate_ID,Candidate_Name,Position,Department,Source,Application_Status,City,Application_Date,Interview_Date,Offer_Date,Years_of_Experience,Expected_Salary,Education,Final_Result
+APP-10000,CAND-5000,Emily Taylor,Software Engineer,Product,LinkedIn, HIRED ,Bandng,2025-03-29,2025/04/01,04/08/2025, 10,$2894, Bachelor's ,Pending
+APP-10001,CAND-5001,Sarah Anderson,Data Analyst,IT, JOBSTREET , HIRED ,Tangerang,12-06-2023,11-12-2023,2023-12-11, 9,$2070,Bachelor Degree,
+APP-10002,CAND-5002,Robert Johnson,Project Manager,Engineering,Glints,Hired, Tangerang ,04-17-2024,2024/05/08,, 9,$1495,Bachelor Degree,Accepted
+APP-10003,CAND-5003,ANNA MARTIN,QA Engineer,Data,LinkedIn,Applied,Bandng,23/02/2023,05-03-2023,03/03/2023,7, 958 ,Bachelor Degree,Accepted
+APP-10004,CAND-5004,John Smith,Project Manager,IT,Jobstreet,Interview,Surabaya,2025-03-24,2025/04/03,2025-04-04,2,USD 1429,,accepted
+APP-10005,CAND-5005,Jessica Anderson,Software Engineer,Data,Indeed,Applied,Jakarta,2024-08-13,,2024-09-09,4, 2916 ,Bachelor Degree,Accepted
+APP-10006,CAND-5006,Robert Taylor,Business Analyst,Engineering, JOBSTREET ,interview, Tangerang ,05/11/2024,28-11-2024,2024-11-28, 8,USD 1388,,Rejected
+APP-10007,CAND-5007,David White,QA Engineer,IT,Referral,interview,Bandung,2023-11-19,2023/12/13,,6, 3726 ,Bachelor Degree,Pending
+APP-10008,CAND-5008,Linda Smith,Business Analyst,IT,linkedin,Rejected,Bandung,24/04/2025,07-05-2025,05/21/2025, 0,$1482,,Accepted
+APP-10009,CAND-5009,Jessica Martin,QA Engineer,Data,Referral,interview,Surabaya,02-18-2023,,2023-02-28,0,$1128,Bachelor Degree,Accepted
+APP-10010,CAND-5010,Robert Johnson,Business Analyst,Data,Indeed,interview,Tangerang,17/07/2024,,2024-08-13, 7,USD 3141,Master Degree,
+APP-10011,CAND-5011,Anna White,UI/UX Designer,Product,linkedin,Interview,Bekasi,11-02-2024,17-11-2024,,3, 3394 ,bachelor degree,accepted
+APP-10012,CAND-5012,Jessica Johnson,Business Analyst,IT,linkedin,Hired,jakarta,03/09/2023,20-09-2023,,8,USD 2923,Master Degree,accepted
+APP-10013,CAND-5013,CHRIS ANDERSON,Data Analyst,Operations,Referral,Rejected,Bekasi,02-02-2024,2024/02/24,,7, 4093 ,bachelor degree,Pending
+APP-10014,CAND-5014,Michael Smith,Software Engineer,Operations,Glints,Applied, Tangerang ,2023-05-07,2023/05/16,05/17/2023, 6,$3426,,Accepted
+APP-10015,CAND-5015,JOHN JOHNSON,DevOps Engineer,Data,Jobstreet,Offer,Jakarta,05-09-2024,,05/17/2024,6,USD 4486,Master Degree,Pending
+APP-10016,CAND-5016,david white,IT Support,Engineering,LinkedIn,Offer,Bandng,28/04/2025,,,5, 1208 , Bachelor's ,
+APP-10017,CAND-5017,Michael Johnson,Software Engineer,IT,LinkedIn,Offer,Tangerang,04-18-2024,2024/04/16,,7,USD 3062,Bachelor Degree,Pending
+APP-10018,CAND-5018,Emily Thomas,IT Support,Engineering,Indeed,Hired, Tangerang ,2025-01-17,2025/02/04,2025-02-14, 9, 1456 ,Bachelor Degree,Accepted
+APP-10019,CAND-5019,Jessica Anderson,DevOps Engineer,Operations, JOBSTREET ,Interview,Bandung,2023-06-24,,,9,$2792,bachelor degree,Accepted
+APP-10020,CAND-5020,David Smith,IT Support,Engineering,linkedin, HIRED ,Jakarta,12-12-2024,2024/12/18,12/31/2024,5, 2576 , Bachelor's ,accepted
+APP-10021,CAND-5021,Michael Johnson,QA Engineer,Operations,LinkedIn,Interview,Jakarta,2023-08-05,,09/03/2023, 3, 2288 ,Bachelor Degree,Pending
+APP-10022,CAND-5022,Jessica Anderson,Business Analyst,Operations,Indeed,interview, Tangerang ,2023-11-12,2023/11/20,2023-11-20,5,$4818,Bachelor Degree,
+APP-10023,CAND-5023,Sarah Johnson,UI/UX Designer,IT,Glints,Applied,Bandung,2023-07-31,07-08-2023,,2, 4745 , Bachelor's ,Rejected
+APP-10024,CAND-5024,Emily Thomas,Project Manager,Product,LinkedIn,Offer,Bandung,30/05/2023,23-06-2023,2023-07-06,5,USD 3829, Bachelor's ,accepted
+APP-10025,CAND-5025,Anna Johnson,Data Analyst,Engineering,linkedin,Applied,Bandng,08-12-2023,02-09-2023,2023-09-12,10,$3095,bachelor degree,accepted
+APP-10026,CAND-5026,Linda Martin,Business Analyst,Product,Glints, HIRED ,Bekasi,2025-03-10,2025/04/03,2025-04-01, 6,USD 2300,,Pending
+APP-10027,CAND-5027,John Taylor,Business Analyst,Operations,Jobstreet,Applied,Jakarta,2024-01-27,2024/02/07,, 6, 3783 ,bachelor degree,Pending
+APP-10028,CAND-5028,Emily Thomas,Business Analyst,Operations, JOBSTREET ,Hired,Surabaya,2023-12-13,,12/23/2023,0, 3393 ,Bachelor Degree,
+APP-10029,CAND-5029,Michael Taylor,DevOps Engineer,Engineering,linkedin, HIRED ,Tangerang,29/08/2024,2024/09/16,09/26/2024, 0, 1493 ,Bachelor Degree,
+APP-10030,CAND-5030,jessica thomas,UI/UX Designer,Operations,LinkedIn,Rejected,Bekasi,2025-02-12,,, 1,USD 1811,Bachelor Degree,
+APP-10031,CAND-5031,Sarah Johnson,IT Support,Operations,linkedin,Applied,Surabaya,2024-09-19,21-09-2024,2024-09-22, 1,USD 2562,Bachelor Degree,Accepted
+APP-10032,CAND-5032,Sarah Thomas,UI/UX Designer,Engineering,Jobstreet,Interview,Bandng,11-23-2023,,2023-12-12,5,USD 4105,,Accepted
+APP-10033,CAND-5033,Emily Brown,Project Manager,IT,linkedin,Rejected, Tangerang ,2023-06-11,03-07-2023,2023-07-11,5,USD 3974,bachelor degree,Rejected
+APP-10034,CAND-5034,LINDA SMITH,QA Engineer,Engineering,LinkedIn,Rejected,Bandng,2024-11-06,02-11-2024,, 6,$4991,,Pending
+APP-10035,CAND-5035,Chris Johnson,IT Support,Operations,Indeed,Offer,Bandng,11-24-2024,,12/01/2024,8,USD 1923,,
+APP-10036,CAND-5036,Linda Anderson,DevOps Engineer,Data,linkedin,Applied,Bandung,07-01-2023,09-07-2023,07/18/2023, 7,USD 3147, Bachelor's ,Pending
+APP-10037,CAND-5037,linda johnson,UI/UX Designer,Data,Referral,Offer,Surabaya,31/08/2024,,,6,$1554, Bachelor's ,Accepted
+APP-10038,CAND-5038,John Thomas,Data Analyst,IT,Jobstreet, HIRED , Tangerang ,2024-10-26,,2024-11-15,7,USD 2616,,accepted
+APP-10039,CAND-5039,Michael Smith,QA Engineer,Product,LinkedIn,Rejected,jakarta,08/02/2023,,2023-03-07, 2,$1144,,Rejected
+APP-10040,CAND-5040,CHRIS THOMAS,Data Analyst,Product,LinkedIn,Interview,Jakarta,01-15-2025,2025/01/20,2025-01-17, 8, 2917 ,Bachelor Degree,accepted
+APP-10041,CAND-5041,david thomas,Data Analyst,Engineering,Jobstreet,Offer, Tangerang ,2024-03-11,23-03-2024,, 3,USD 3258, Bachelor's ,Pending
+APP-10042,CAND-5042,robert anderson,Project Manager,Engineering,linkedin,Interview,Bandung,07-03-2024,2024/07/11,2024-07-12,2,$3223,Bachelor Degree,Rejected
+APP-10043,CAND-5043,Anna Anderson,UI/UX Designer,Engineering,LinkedIn,Offer,Surabaya,2023-11-24,2023/12/16,12/26/2023, 10,USD 2501,Bachelor Degree,Rejected
+APP-10044,CAND-5044,Emily Anderson,Software Engineer,Product,Jobstreet, HIRED ,jakarta,13/06/2023,29-06-2023,,1, 2888 , Bachelor's ,Accepted
+APP-10045,CAND-5045,Robert Smith,Software Engineer,Engineering,Jobstreet,Hired,Jakarta,2024-12-11,2024/12/22,, 8,$4316,Master Degree,Rejected
+APP-10046,CAND-5046,linda smith,UI/UX Designer,Data,linkedin,interview,Jakarta,2024-01-21,2024/01/30,02/10/2024, 1, 3264 ,Bachelor Degree,Pending
+APP-10047,CAND-5047,david thomas,QA Engineer,Product,Referral, HIRED ,Bandng,22/04/2024,03-05-2024,,8,$1299,,accepted
+APP-10048,CAND-5048,david thomas,DevOps Engineer,Data,linkedin,Rejected,jakarta,28/01/2025,2025/02/22,,9,USD 4041,,Accepted
+APP-10049,CAND-5049,Jessica Martin,Software Engineer,IT,Referral,interview,Bandung,27/12/2023,10-01-2024,,8,$3702,bachelor degree,Rejected
+APP-10050,CAND-5050,SARAH JOHNSON,Data Analyst,Engineering,linkedin,Offer,Bekasi,18/01/2024,18-01-2024,01/15/2024,4,USD 1842,,
+APP-10051,CAND-5051,Jessica Johnson,Project Manager,Engineering, JOBSTREET ,Applied,Bandng,12-03-2023,2023/12/26,01/09/2024, 7,USD 2701, Bachelor's ,accepted
+APP-10052,CAND-5052,Anna Johnson,QA Engineer,Operations,Indeed,Applied,Surabaya,03-31-2023,11-04-2023,, 5, 4941 ,Master Degree,Pending
+APP-10053,CAND-5053,Michael Taylor,IT Support,Product,Referral,Offer, Tangerang ,27/02/2024,27-02-2024,, 5,USD 1393,,accepted
+APP-10054,CAND-5054,Robert Smith,DevOps Engineer,Operations,Referral,Interview,Jakarta,2023-07-27,12-08-2023,2023-08-16,0,$2636, Bachelor's ,Accepted
+APP-10055,CAND-5055,david taylor,DevOps Engineer,IT,Glints,Rejected,Surabaya,03-02-2024,,, 10,$4086, Bachelor's ,accepted
+APP-10056,CAND-5056,Michael Johnson,DevOps Engineer,IT,Glints,Applied,Bandung,2024-08-01,,2024-08-15,1,USD 1150, Bachelor's ,accepted
+APP-10057,CAND-5057,ROBERT SMITH,Project Manager,Data,Referral, HIRED ,Surabaya,09/12/2023,2023/12/09,12/22/2023, 0,USD 2603,bachelor degree,Rejected
+APP-10058,CAND-5058,Chris Taylor,IT Support,Product,Referral,Offer,Bandung,2023-09-16,18-09-2023,09/20/2023,3,$923,,Rejected
+APP-10059,CAND-5059,JOHN MARTIN,IT Support,Product,Indeed, HIRED ,Bekasi,2023-05-17,,,10, 4772 ,,Pending
+APP-10060,CAND-5060,Sarah White,QA Engineer,Engineering,LinkedIn,Rejected,jakarta,2024-12-05,2024/12/27,,6,USD 2927,Bachelor Degree,Rejected
+APP-10061,CAND-5061,John Johnson,Data Analyst,Operations, JOBSTREET ,interview,Jakarta,2023-04-09,04-04-2023,04/11/2023, 7,USD 2914,bachelor degree,Accepted
+APP-10062,CAND-5062,Michael Brown,Project Manager,Engineering,Referral,Applied,Bandung,16/08/2024,2024/08/14,08/14/2024,3,$3679,,
+APP-10063,CAND-5063,Jessica Anderson,IT Support,Product,Jobstreet,Applied,Bekasi,18/12/2023,,2023-12-25,10,$2044,,Accepted
+APP-10064,CAND-5064,Robert Smith,UI/UX Designer,Data,LinkedIn,Applied,Bekasi,16/01/2024,01-02-2024,02/16/2024, 2,$2721,,accepted
+APP-10065,CAND-5065,Emily Smith,IT Support,IT,Jobstreet,Applied,jakarta,2023-02-11,,02/20/2023, 7, 1953 ,Bachelor Degree,
+APP-10066,CAND-5066,Jessica Anderson,Project Manager,Product,Jobstreet,Interview,jakarta,2024-02-16,2024/03/07,, 9,$3973, Bachelor's ,Accepted
+APP-10067,CAND-5067,robert white,QA Engineer,Engineering,Indeed,Offer,Bekasi,12-23-2024,2024/12/28,,2, 4377 ,Bachelor Degree,Rejected
+APP-10068,CAND-5068,Chris Taylor,IT Support,Product,Jobstreet,interview,Bandng,10-27-2023,,11/24/2023, 4, 810 ,,Rejected
+APP-10069,CAND-5069,John Johnson,IT Support,Engineering,Referral,Rejected, Tangerang ,25/09/2023,,, 8,USD 2079, Bachelor's ,Rejected
+APP-10070,CAND-5070,John Martin,QA Engineer,Product,Indeed,Hired,Bandng,24/05/2023,2023/05/22,,8,USD 2735, Bachelor's ,Pending
+APP-10071,CAND-5071,Robert White,QA Engineer,Product,Glints,Offer, Tangerang ,2023-08-03,,2023-08-31,8,USD 3128,Bachelor Degree,Pending
+APP-10072,CAND-5072,JESSICA WHITE,UI/UX Designer,Product,LinkedIn,Applied,Bandung,2023-10-24,,11/09/2023, 7,USD 4402, Bachelor's ,accepted
+APP-10073,CAND-5073,Emily Anderson,QA Engineer,Product,linkedin,Hired,jakarta,21/07/2024,24-07-2024,08/04/2024, 3, 2510 ,bachelor degree,
+APP-10074,CAND-5074,Sarah White,UI/UX Designer,Data,linkedin,Offer,Bandng,05-01-2023,,2023-05-24, 3, 4912 ,bachelor degree,Pending
+APP-10075,CAND-5075,Michael Brown,Data Analyst,Operations,Jobstreet, HIRED ,jakarta,12-21-2024,19-12-2024,2024-12-16, 7, 525 , Bachelor's ,Accepted
+APP-10076,CAND-5076,Anna Martin,Project Manager,IT,Indeed,Hired,Bandung,01-02-2023,09-01-2023,01/14/2023,6,USD 3835,bachelor degree,Rejected
+APP-10077,CAND-5077,linda taylor,UI/UX Designer,Product,LinkedIn,Hired,Surabaya,19/07/2023,,2023-08-02,5, 4360 ,bachelor degree,Rejected
+APP-10078,CAND-5078,Emily Martin,Software Engineer,Operations, JOBSTREET , HIRED , Tangerang ,26/02/2024,2024/03/07,03/17/2024,6,USD 2490, Bachelor's ,Accepted
+APP-10079,CAND-5079,ANNA BROWN,Business Analyst,Engineering,Jobstreet,interview, Tangerang ,2023-05-15,2023/05/30,,2,USD 2056,Bachelor Degree,Rejected
+APP-10080,CAND-5080,Sarah Taylor,Software Engineer,Operations,Jobstreet,Interview,Surabaya,24/01/2025,,2025-02-23, 0,$1800, Bachelor's ,Pending
+APP-10081,CAND-5081,Anna White,IT Support,Operations,linkedin,Applied,Bandung,02-23-2023,06-03-2023,03/13/2023,10,$4704, Bachelor's ,Rejected
+APP-10082,CAND-5082,David Smith,Software Engineer,Engineering,Jobstreet, HIRED ,Jakarta,02-17-2025,12-03-2025,,2,$3220, Bachelor's ,Pending
+APP-10083,CAND-5083,John Brown,Software Engineer,Data,Glints,Offer,Jakarta,02-13-2025,2025/02/12,2025-02-11,8, 2855 ,,Pending
+APP-10084,CAND-5084,Jessica Martin,Data Analyst,Product,Indeed,Offer,Tangerang,06-03-2024,2024/06/20,,8,$3465,,Rejected
+APP-10085,CAND-5085,Anna Brown,UI/UX Designer,Operations,Jobstreet,Hired,Surabaya,2023-01-30,13-02-2023,02/26/2023,8, 3815 ,Bachelor Degree,Accepted
+APP-10086,CAND-5086,JESSICA JOHNSON,Software Engineer,Data,Glints,Rejected,jakarta,2023-07-19,06-08-2023,2023-08-10, 3,USD 667,Master Degree,Accepted
+APP-10087,CAND-5087,Anna White,UI/UX Designer,Engineering,Jobstreet,Applied,Bandng,02-09-2023,,02/18/2023,6, 4939 ,Master Degree,Rejected
+APP-10088,CAND-5088,Linda Johnson,Data Analyst,Product,linkedin,Hired,Bandng,2024-05-09,22-05-2024,2024-05-28, 6, 2892 ,,Rejected
+APP-10089,CAND-5089,John Brown,QA Engineer,Engineering,Glints, HIRED ,Jakarta,17/12/2024,,12/15/2024, 10, 3629 ,bachelor degree,
+APP-10090,CAND-5090,Linda Johnson,DevOps Engineer,IT,Indeed,interview,Tangerang,04-30-2023,2023/04/30,05/11/2023,0, 811 ,Bachelor Degree,
+APP-10091,CAND-5091,David Thomas,Business Analyst,Operations,Glints,Hired,Bandng,01-01-2025,2025/01/26,,0, 3224 ,,Pending
+APP-10092,CAND-5092,Michael Brown,QA Engineer,IT,Referral,interview,Tangerang,04-18-2023,05-05-2023,05/04/2023,5, 3177 ,Master Degree,Accepted
+APP-10093,CAND-5093,John Johnson,IT Support,Engineering,linkedin,Rejected,Surabaya,07-16-2023,07-08-2023,2023-08-21,5,USD 3137,Master Degree,Rejected
+APP-10094,CAND-5094,Linda Brown,Project Manager,Operations, JOBSTREET ,Offer, Tangerang ,2024-12-29,2025/01/14,, 9,$501,,Pending
+APP-10095,CAND-5095,Chris Taylor,IT Support,IT,Jobstreet,Rejected,jakarta,24/09/2024,,,2, 1615 ,bachelor degree,Pending
+APP-10096,CAND-5096,David Brown,Software Engineer,IT,Referral,Rejected,Bandung,27/02/2025,2025/03/09,2025-03-22,6,$1637,,accepted
+APP-10097,CAND-5097,Chris White,Data Analyst,Engineering,Jobstreet,interview,Bekasi,2023-05-28,2023/06/05,2023-06-12,3, 2353 ,Master Degree,
+APP-10098,CAND-5098,Emily Brown,DevOps Engineer,Product, JOBSTREET ,Hired,jakarta,05/12/2024,18-12-2024,, 3,$1865,Master Degree,
+APP-10099,CAND-5099,Jessica Johnson,QA Engineer,Product,linkedin,Interview,jakarta,2023-05-11,2023/06/01,06/12/2023,10,USD 2512,Master Degree,Pending
+APP-10100,CAND-5100,Jessica Johnson,DevOps Engineer,Operations,linkedin,Offer,Bekasi,02-16-2025,2025/02/13,02/13/2025, 9, 1414 ,Master Degree,Pending
+APP-10101,CAND-5101,Emily Thomas,Software Engineer,IT,Glints,interview,Surabaya,2023-04-17,,,3,USD 4345,bachelor degree,accepted
+APP-10102,CAND-5102,Michael Taylor,QA Engineer,Product,Indeed,Applied,Surabaya,31/03/2025,2025/04/25,,4,USD 4550, Bachelor's ,Pending
+APP-10103,CAND-5103,Jessica Martin,Software Engineer,Product,linkedin, HIRED ,Surabaya,05-29-2024,,06/05/2024,4,USD 3145,Master Degree,accepted
+APP-10104,CAND-5104,Michael Brown,Software Engineer,IT,Glints,Rejected,Jakarta,24/09/2023,2023/10/18,2023-10-29,4,USD 2997,Master Degree,accepted
+APP-10105,CAND-5105,JESSICA WHITE,Data Analyst,Data,linkedin,Rejected,Jakarta,05-07-2024,2024/05/02,, 10, 630 ,Master Degree,Pending
+APP-10106,CAND-5106,Jessica Martin,IT Support,Engineering,LinkedIn,interview,Bandng,25/05/2024,01-06-2024,06/15/2024, 0,$4886, Bachelor's ,accepted
+APP-10107,CAND-5107,Linda Thomas,DevOps Engineer,IT,Referral,Hired,Surabaya,01-20-2024,08-02-2024,2024-02-12, 5,$3732,Master Degree,Accepted
+APP-10108,CAND-5108,Michael Taylor,DevOps Engineer,IT,Indeed,Offer,Tangerang,2023-04-28,05-05-2023,,8,USD 2988,bachelor degree,accepted
+APP-10109,CAND-5109,Emily Martin,IT Support,Product,linkedin, HIRED ,jakarta,04/03/2023,,03/17/2023,7, 3792 ,,accepted
+APP-10110,CAND-5110,ROBERT THOMAS,Data Analyst,Engineering, JOBSTREET ,Applied,jakarta,17/02/2023,,, 0,$3759,,Rejected
+APP-10111,CAND-5111,Linda Anderson,IT Support,Data,Glints,Rejected,jakarta,2024-12-14,,, 2,$2225, Bachelor's ,Rejected
+APP-10112,CAND-5112,John Johnson,UI/UX Designer,Data,Glints,Hired,jakarta,09-23-2023,,10/27/2023,6, 2214 ,Bachelor Degree,Accepted
+APP-10113,CAND-5113,Linda Brown,Software Engineer,Product,Referral,Offer,Bekasi,12/03/2025,2025/03/08,2025-03-16,1,$735, Bachelor's ,Pending
+APP-10114,CAND-5114,john thomas,QA Engineer,Operations,Glints,Hired,Bandung,2024-05-23,2024/06/15,06/22/2024,7,USD 3246,Master Degree,
+APP-10115,CAND-5115,Chris Johnson,UI/UX Designer,IT,Indeed, HIRED ,jakarta,08-09-2024,2024/08/22,08/24/2024,4,$3480,bachelor degree,
+APP-10116,CAND-5116,ROBERT SMITH,Project Manager,Engineering,linkedin,Offer,Jakarta,2024-09-15,,, 3,USD 2571, Bachelor's ,
+APP-10117,CAND-5117,Linda Anderson,Project Manager,Data,Glints,Interview,Tangerang,04-10-2024,30-04-2024,,8, 1202 ,bachelor degree,accepted
+APP-10118,CAND-5118,Linda Brown,IT Support,Product, JOBSTREET ,interview,jakarta,2024-03-26,2024/04/14,,10,USD 3935,Master Degree,accepted
+APP-10119,CAND-5119,EMILY BROWN,Software Engineer,IT,Jobstreet,Applied,Bandng,24/11/2024,21-11-2024,,6, 907 , Bachelor's ,Pending
+APP-10120,CAND-5120,David Johnson,DevOps Engineer,IT,Jobstreet,interview,Bandng,2023-11-26,,12/11/2023,0,USD 4076,bachelor degree,accepted
+APP-10121,CAND-5121,david brown,UI/UX Designer,Operations,Glints,Rejected,Bandng,2023-09-04,,2023-09-26, 2,USD 2390,Master Degree,
+APP-10122,CAND-5122,Sarah White,QA Engineer,IT,LinkedIn,Rejected,jakarta,07-28-2023,,, 6,USD 4958,bachelor degree,accepted
+APP-10123,CAND-5123,JESSICA JOHNSON,Project Manager,Operations,Glints, HIRED ,jakarta,24/05/2024,,06/19/2024, 0, 4803 ,Bachelor Degree,Pending
+APP-10124,CAND-5124,David Brown,Software Engineer,Engineering,LinkedIn, HIRED , Tangerang ,05/10/2024,2024/10/23,, 6,$3339,Bachelor Degree,Pending
+APP-10125,CAND-5125,John Brown,QA Engineer,Data,LinkedIn,interview,Jakarta,2023-07-22,,, 0,$3081,Master Degree,
+APP-10126,CAND-5126,JESSICA ANDERSON,Business Analyst,Operations, JOBSTREET ,Offer,Jakarta,2024-12-04,,2024-12-29, 5,$2936,,Pending
+APP-10127,CAND-5127,Emily Johnson,UI/UX Designer,Data,Referral,Offer, Tangerang ,2023-03-28,2023/03/23,,6, 1871 ,Master Degree,
+APP-10128,CAND-5128,David Anderson,Business Analyst,Operations,Glints,interview, Tangerang ,18/05/2023,04-06-2023,, 7,$2101,bachelor degree,accepted
+APP-10129,CAND-5129,Linda Brown,Project Manager,Operations, JOBSTREET ,Applied, Tangerang ,12/05/2024,,,8, 511 ,,Pending
+APP-10130,CAND-5130,David Johnson,Software Engineer,IT, JOBSTREET ,Rejected,Surabaya,08-05-2024,,2024-08-25, 5,$3143,Master Degree,Accepted
+APP-10131,CAND-5131,Michael Johnson,Software Engineer,Engineering,Indeed, HIRED ,Jakarta,12/08/2023,,08/24/2023,1,USD 1395,Master Degree,accepted
+APP-10132,CAND-5132,David Smith,IT Support,Product,linkedin,Rejected,Tangerang,07/09/2023,20-09-2023,10/01/2023,10, 2902 ,,Rejected
+APP-10133,CAND-5133,Emily Johnson,IT Support,Product,LinkedIn, HIRED ,Tangerang,20/01/2023,,2023-02-02, 9,USD 3344,Master Degree,Pending
+APP-10134,CAND-5134,John Thomas,Business Analyst,Engineering,Glints,Offer,Bekasi,2024-02-29,,2024-03-24,5,USD 4519,Bachelor Degree,Rejected
+APP-10135,CAND-5135,Emily Thomas,QA Engineer,Data,LinkedIn,Offer,Bandng,12-04-2024,,01/04/2025, 2, 3489 ,Master Degree,Pending
+APP-10136,CAND-5136,Sarah Johnson,QA Engineer,Operations,Indeed,Applied,Bandng,03-12-2024,09-03-2024,03/13/2024,4,$2138, Bachelor's ,accepted
+APP-10137,CAND-5137,linda martin,QA Engineer,Product,Referral,Offer,Bandng,06-20-2023,21-06-2023,07/06/2023,2,USD 2983,Master Degree,accepted
+APP-10138,CAND-5138,EMILY TAYLOR,Software Engineer,Operations,Referral,Offer,jakarta,09-26-2023,,10/11/2023,4,USD 1803, Bachelor's ,Pending
+APP-10139,CAND-5139,linda thomas,Business Analyst,Operations,Glints,Rejected, Tangerang ,2023-02-20,,2023-03-09, 3,$4935, Bachelor's ,Rejected
+APP-10140,CAND-5140,DAVID JOHNSON,IT Support,Data,Referral,Applied, Tangerang ,02/12/2024,2024/12/01,12/08/2024,2, 3167 ,Master Degree,
+APP-10141,CAND-5141,Emily Taylor,IT Support,Product,Jobstreet,Hired,Jakarta,07-22-2024,2024/07/28,2024-08-05,5,$3643, Bachelor's ,Rejected
+APP-10142,CAND-5142,Anna Martin,Project Manager,Data,Indeed,Rejected,Surabaya,31/03/2023,,, 3, 3703 ,Master Degree,
+APP-10143,CAND-5143,Michael Smith,IT Support,Operations, JOBSTREET ,interview,Bandng,09-30-2024,,, 10, 2252 ,Master Degree,Accepted
+APP-10144,CAND-5144,Robert Johnson,DevOps Engineer,Product,Jobstreet,Applied,Jakarta,11-20-2023,18-11-2023,, 8,$1909, Bachelor's ,accepted
+APP-10145,CAND-5145,Anna Anderson,Business Analyst,Data, JOBSTREET ,Offer,jakarta,29/05/2024,2024/06/01,, 2,$826,,Accepted
+APP-10146,CAND-5146,Jessica Smith,IT Support,IT,Glints,Hired,Bandung,2023-04-17,2023/04/24,2023-04-23, 10,$4309, Bachelor's ,
+APP-10147,CAND-5147,Robert White,QA Engineer,Data,LinkedIn,Interview,Tangerang,15/01/2024,,2024-01-30,5, 2860 ,bachelor degree,
+APP-10148,CAND-5148,Emily Anderson,Software Engineer,Engineering,Indeed,Offer, Tangerang ,2025-03-31,05-04-2025,04/14/2025,3,$1119,,Rejected
+APP-10149,CAND-5149,Anna Taylor,DevOps Engineer,IT,Jobstreet,Offer,Bandng,10-25-2024,18-11-2024,11/25/2024, 6,$3747,Bachelor Degree,Rejected
+APP-10150,CAND-5150,Michael Anderson,Business Analyst,Data,Referral,Rejected,Jakarta,31/03/2023,2023/04/03,2023-04-11,4, 2396 ,,Rejected
+APP-10151,CAND-5151,Robert Johnson,Project Manager,Data,LinkedIn,Rejected,Tangerang,18/06/2024,,2024-06-28,2,$2305, Bachelor's ,Pending
+APP-10152,CAND-5152,CHRIS MARTIN,DevOps Engineer,Engineering,LinkedIn,Offer,Jakarta,02/12/2024,23-12-2024,2024-12-30,2,USD 3589,,
+APP-10153,CAND-5153,Linda Brown,Data Analyst,Product,Indeed,Interview,Bekasi,08-11-2023,29-08-2023,2023-09-11,7, 2333 ,,Accepted
+APP-10154,CAND-5154,Linda Brown,IT Support,IT,Jobstreet,Interview,Bandng,15/04/2025,,,1, 2911 ,Master Degree,accepted
+APP-10155,CAND-5155,sarah anderson,UI/UX Designer,Product,Indeed,Offer,Tangerang,31/01/2023,,2023-02-12, 4,$3171,Bachelor Degree,
+APP-10156,CAND-5156,Michael Martin,IT Support,Engineering,LinkedIn, HIRED , Tangerang ,19/03/2025,,04/03/2025, 6,$3580, Bachelor's ,accepted
+APP-10157,CAND-5157,CHRIS BROWN,DevOps Engineer,Engineering,LinkedIn,Applied,Bekasi,01/03/2025,24-02-2025,, 0, 1399 ,bachelor degree,Accepted
+APP-10158,CAND-5158,LINDA WHITE,DevOps Engineer,Product,Indeed,Interview,Bekasi,05-28-2024,05-06-2024,,6,$2181, Bachelor's ,Accepted
+APP-10159,CAND-5159,Michael Thomas,Project Manager,Operations,Referral, HIRED ,Surabaya,02-05-2023,21-02-2023,,3,$1861,Bachelor Degree,
+APP-10160,CAND-5160,Emily Brown,IT Support,Engineering,Referral, HIRED ,Tangerang,03/01/2023,,2023-01-30,6, 2223 ,,accepted
+APP-10161,CAND-5161,Robert Martin,UI/UX Designer,Data, JOBSTREET ,Interview,jakarta,14/11/2024,,,0,$1227,Master Degree,accepted
+APP-10162,CAND-5162,EMILY BROWN,QA Engineer,Operations, JOBSTREET ,Offer,Tangerang,20/10/2024,07-11-2024,2024-11-04, 3,USD 1570,bachelor degree,
+APP-10163,CAND-5163,David Johnson,Software Engineer,Data,linkedin,Rejected,Bekasi,2025-02-08,,,10,USD 3001,bachelor degree,Accepted
+APP-10164,CAND-5164,Chris Anderson,Business Analyst,Engineering,Referral,Applied,jakarta,2023-12-12,13-12-2023,, 0,USD 1910, Bachelor's ,Pending
+APP-10165,CAND-5165,Michael Anderson,IT Support,Engineering,Jobstreet,Offer, Tangerang ,2023-01-26,,2023-02-09,3, 4216 ,,Rejected
+APP-10166,CAND-5166,Jessica Smith,IT Support,Engineering,Indeed,Rejected, Tangerang ,2024-08-13,,, 0, 1182 , Bachelor's ,Accepted
+APP-10167,CAND-5167,ROBERT BROWN,Business Analyst,Product,Indeed,Hired,Bandung,11/04/2024,12-04-2024,2024-04-20,9,USD 3120,Master Degree,Pending
+APP-10168,CAND-5168,Jessica Thomas,IT Support,Engineering,Glints, HIRED ,Bekasi,08-31-2023,,,9, 1734 ,Bachelor Degree,Pending
+APP-10169,CAND-5169,jessica brown,DevOps Engineer,Operations,Referral,interview,jakarta,2023-04-15,,, 6, 1669 ,,
+APP-10170,CAND-5170,John Taylor,Business Analyst,Operations,Glints,Rejected,Bandng,2024-05-20,,05/29/2024,6, 3350 ,bachelor degree,Accepted
+APP-10171,CAND-5171,Michael Johnson,IT Support,IT,LinkedIn, HIRED ,Surabaya,10-23-2023,2023/11/13,2023-11-11, 1,$2630,Bachelor Degree,accepted
+APP-10172,CAND-5172,Michael Anderson,Project Manager,Operations,Referral,Offer, Tangerang ,21/02/2023,27-02-2023,03/14/2023,3, 3251 ,Master Degree,Rejected
+APP-10173,CAND-5173,Anna Taylor,Project Manager,Engineering,Jobstreet,Interview,Bekasi,09-13-2024,2024/09/15,2024-09-29, 1,$2950,,accepted
+APP-10174,CAND-5174,Chris Smith,Business Analyst,Operations,Referral,Hired,Bandng,21/10/2023,15-11-2023,,5,$2729,,Rejected
+APP-10175,CAND-5175,ANNA BROWN,IT Support,IT,Jobstreet,Interview,Bekasi,10-09-2023,2023/10/16,10/18/2023,4,$3573,bachelor degree,Rejected
+APP-10176,CAND-5176,Sarah Thomas,Project Manager,Data,Indeed,Hired,Jakarta,08-01-2024,18-08-2024,,5,USD 1340,,accepted
+APP-10177,CAND-5177,Sarah White,UI/UX Designer,Engineering,LinkedIn,Interview,Jakarta,09-01-2024,,09/20/2024,0,$4565, Bachelor's ,Pending
+APP-10178,CAND-5178,John Johnson,QA Engineer,Operations,Glints, HIRED ,Surabaya,11/02/2025,2025/02/17,, 10, 3158 ,Master Degree,accepted
+APP-10179,CAND-5179,David White,IT Support,IT, JOBSTREET , HIRED ,Bandung,08-16-2024,02-09-2024,2024-09-05,2,$1660,bachelor degree,
+APP-10180,CAND-5180,John Taylor,UI/UX Designer,Engineering,LinkedIn,Interview,jakarta,09/09/2024,,09/29/2024,4, 2361 ,Bachelor Degree,
+APP-10181,CAND-5181,David Brown,IT Support,Engineering,Glints,Offer,Jakarta,2023-10-11,2023/10/17,10/21/2023,2,$3419,Master Degree,
+APP-10182,CAND-5182,Sarah Taylor,DevOps Engineer,Data, JOBSTREET ,interview,Jakarta,03-12-2025,06-04-2025,2025-04-19,7,USD 1472,Bachelor Degree,Pending
+APP-10183,CAND-5183,Michael Taylor,UI/UX Designer,Operations,Jobstreet,Hired, Tangerang ,10/08/2024,21-08-2024,,10, 3833 ,Master Degree,Rejected
+APP-10184,CAND-5184,Robert Smith,Software Engineer,Operations,Glints, HIRED ,Surabaya,12-17-2023,2024/01/06,2024-01-10,3,USD 3257,Bachelor Degree,Pending
+APP-10185,CAND-5185,Michael Martin,Data Analyst,Data,Jobstreet,Interview,Tangerang,09-06-2023,2023/09/17,09/26/2023,9, 2805 , Bachelor's ,Rejected
+APP-10186,CAND-5186,John Anderson,QA Engineer,Data,Jobstreet,Applied,Surabaya,2023-05-14,2023/05/26,2023-05-27,0,USD 1394,Bachelor Degree,accepted
+APP-10187,CAND-5187,Emily Smith,UI/UX Designer,Operations,linkedin,Rejected, Tangerang ,12-07-2024,2024/12/25,,9, 4415 ,Master Degree,Accepted
+APP-10188,CAND-5188,EMILY BROWN,Data Analyst,IT,Referral,Applied,Jakarta,02/07/2024,2024/07/09,, 5,USD 1202, Bachelor's ,
+APP-10189,CAND-5189,David Brown,UI/UX Designer,Operations, JOBSTREET ,Interview,Bekasi,2024-02-06,06-02-2024,2024-02-12,7,$984,Bachelor Degree,Accepted
+APP-10190,CAND-5190,Chris Johnson,Software Engineer,Engineering,Referral,Offer,Surabaya,2023-09-08,,, 4, 2119 ,bachelor degree,Rejected
+APP-10191,CAND-5191,ROBERT TAYLOR,Data Analyst,Engineering, JOBSTREET ,Applied,Bandng,07/06/2023,18-06-2023,2023-07-01,9, 3789 ,,Accepted
+APP-10192,CAND-5192,Chris Taylor,Software Engineer,Data,Indeed, HIRED , Tangerang ,18/08/2023,,09/23/2023,0, 718 ,Bachelor Degree,Accepted
+APP-10193,CAND-5193,Chris Taylor,IT Support,IT,linkedin,Rejected,Bandung,2023-12-04,30-11-2023,, 7,$2320,,Rejected
+APP-10194,CAND-5194,Sarah Anderson,Business Analyst,Product,Indeed, HIRED ,Bekasi,13/04/2024,2024/04/09,04/22/2024, 9,USD 3730,Master Degree,Accepted
+APP-10195,CAND-5195,Anna Brown,Data Analyst,Operations,Indeed,Interview,Bandung,28/04/2025,2025/05/09,,6,$3558,Master Degree,
+APP-10196,CAND-5196,Robert Brown,QA Engineer,Engineering,Indeed,Rejected,jakarta,06-08-2024,2024/06/07,2024-06-13,8,$4226,Master Degree,Accepted
+APP-10197,CAND-5197,Chris Smith,IT Support,IT,linkedin,Interview,Tangerang,10-28-2023,18-11-2023,2023-11-19, 5,$4323,bachelor degree,Rejected
+APP-10198,CAND-5198,John Martin,IT Support,Operations,Referral,Hired, Tangerang ,10-19-2023,2023/10/22,2023-11-04, 4, 1310 ,Bachelor Degree,Rejected
+APP-10199,CAND-5199,ROBERT JOHNSON,Software Engineer,Operations,Referral,Applied,Surabaya,2024-02-16,2024/02/20,,4, 4159 ,Master Degree,Accepted
+APP-10200,CAND-5200,John Smith,Software Engineer,Data,linkedin,Offer,Surabaya,2024-04-26,,, 7,USD 4723, Bachelor's ,
+APP-10201,CAND-5201,Jessica Smith,DevOps Engineer,Product,Referral,Interview,Bandng,2024-11-01,2024/11/25,11/25/2024, 3, 1169 ,Master Degree,Rejected
+APP-10202,CAND-5202,DAVID THOMAS,Business Analyst,Engineering,Glints,Offer,Bandng,10-15-2024,2024/11/07,11/13/2024, 5, 851 ,bachelor degree,Accepted
+APP-10203,CAND-5203,sarah smith,Business Analyst,Engineering,Jobstreet,Interview,Surabaya,11-01-2024,,2024-12-06,9, 3303 ,Master Degree,accepted
+APP-10204,CAND-5204,Linda Anderson,QA Engineer,Product,Glints,Hired,jakarta,10-03-2023,28-10-2023,2023-11-01,7,USD 4757,,accepted
+APP-10205,CAND-5205,Linda Thomas,QA Engineer,Operations,Glints,Rejected,jakarta,2023-08-24,,08/24/2023,1,$4171,Bachelor Degree,Rejected
+APP-10206,CAND-5206,Chris Brown,DevOps Engineer,Product, JOBSTREET ,interview, Tangerang ,05-28-2023,,,0,$1624,bachelor degree,Rejected
+APP-10207,CAND-5207,Linda Anderson,Software Engineer,IT,Indeed,Offer,Bandung,03-09-2025,2025/03/23,03/30/2025, 2,USD 550,Bachelor Degree,
+APP-10208,CAND-5208,John Smith,Software Engineer,IT,Indeed,Offer,jakarta,2023-04-25,,05/20/2023,0, 3592 , Bachelor's ,Rejected
+APP-10209,CAND-5209,CHRIS WHITE,Project Manager,Data,Glints,Rejected,Tangerang,11/03/2024,2024/03/10,03/14/2024,8, 4877 ,Master Degree,Pending
+APP-10210,CAND-5210,DAVID TAYLOR,DevOps Engineer,Operations,linkedin,interview,Bekasi,2023-09-15,07-10-2023,,2, 3594 ,Master Degree,Accepted
+APP-10211,CAND-5211,EMILY JOHNSON,Project Manager,Operations,linkedin,Interview,Bandung,2023-04-30,2023/05/24,05/30/2023,8,$2533,,Rejected
+APP-10212,CAND-5212,Jessica Anderson,QA Engineer,Product,Indeed,interview,Tangerang,2024-10-01,2024/09/29,,5,USD 1088,Bachelor Degree,Accepted
+APP-10213,CAND-5213,Linda Smith,Software Engineer,Engineering,Indeed,Hired,Surabaya,2024-11-12,18-11-2024,,2,USD 2667,Master Degree,Rejected
+APP-10214,CAND-5214,David Martin,DevOps Engineer,Engineering,Indeed,Rejected,Jakarta,05-31-2024,31-05-2024,,7,USD 2907,,Accepted
+APP-10215,CAND-5215,Sarah Smith,Project Manager,Operations,Jobstreet,Hired,Bandung,2023-09-21,2023/09/21,09/29/2023, 7,USD 566,Master Degree,Pending
+APP-10216,CAND-5216,David Taylor,Data Analyst,IT, JOBSTREET ,Rejected,Bandung,02-02-2023,,,7, 3476 ,,Rejected
+APP-10217,CAND-5217,Jessica Brown,Data Analyst,Product, JOBSTREET ,Hired,Bandng,06-14-2024,2024/06/10,, 4,$3422,,
+APP-10218,CAND-5218,Emily Thomas,UI/UX Designer,Data,Indeed,interview,Surabaya,11-10-2023,30-11-2023,,0,$2103,Bachelor Degree,Pending
+APP-10219,CAND-5219,Robert Smith,UI/UX Designer,Engineering,linkedin,interview, Tangerang ,2024-02-04,14-02-2024,2024-02-21,7,USD 4139, Bachelor's ,Accepted
+APP-10220,CAND-5220,David Taylor,DevOps Engineer,Operations,LinkedIn, HIRED ,Bandng,05-28-2023,,2023-06-02, 3, 1276 , Bachelor's ,Pending
+APP-10221,CAND-5221,Anna Anderson,Project Manager,Operations,Referral,Hired,jakarta,27/04/2025,,2025-05-12,3,USD 2527,Bachelor Degree,
+APP-10222,CAND-5222,LINDA BROWN,IT Support,Data,linkedin,Rejected,jakarta,13/07/2023,,07/26/2023,9, 4003 ,Bachelor Degree,Rejected
+APP-10223,CAND-5223,Emily Brown,UI/UX Designer,IT,Indeed,Rejected,Tangerang,2024-12-09,2024/12/22,,1,USD 1224,bachelor degree,Accepted
+APP-10224,CAND-5224,david anderson,QA Engineer,Engineering,Referral, HIRED ,Bandung,2024-04-12,2024/04/26,04/30/2024, 0, 1505 ,bachelor degree,Accepted
+APP-10225,CAND-5225,jessica smith,IT Support,Engineering,Indeed,Hired,Tangerang,10-23-2023,2023/11/05,,1,$3958,Master Degree,Pending
+APP-10226,CAND-5226,DAVID SMITH,Data Analyst,Product,linkedin,Hired,Bandung,2025-02-16,2025/03/03,,10,$3071,bachelor degree,Pending
+APP-10227,CAND-5227,Sarah Thomas,QA Engineer,Engineering, JOBSTREET ,interview,Bandng,03-04-2025,2025/03/01,2025-03-04, 5,USD 3912,bachelor degree,Rejected
+APP-10228,CAND-5228,Jessica White,Business Analyst,Engineering, JOBSTREET ,Applied,Bandung,2023-03-02,06-03-2023,03/17/2023,8, 3386 ,Master Degree,Rejected
+APP-10229,CAND-5229,David Thomas,Software Engineer,Engineering,Indeed, HIRED ,jakarta,07-03-2024,2024/07/18,07/22/2024,3,$4655,Bachelor Degree,Accepted
+APP-10230,CAND-5230,Jessica Brown,Business Analyst,Operations,LinkedIn,interview,Bandng,2023-04-03,,2023-04-22, 7,USD 3692,bachelor degree,Rejected
+APP-10231,CAND-5231,David White,Data Analyst,Data,LinkedIn,Rejected,Jakarta,12/05/2023,,, 4,USD 4578, Bachelor's ,accepted
+APP-10232,CAND-5232,Michael Thomas,Business Analyst,Engineering,Indeed, HIRED , Tangerang ,2024-10-22,10-11-2024,,0,USD 4506,,
+APP-10233,CAND-5233,Jessica Smith,Software Engineer,Data,Indeed,Applied,Jakarta,2024-07-13,03-08-2024,08/09/2024,3,$972, Bachelor's ,Rejected
+APP-10234,CAND-5234,robert taylor,IT Support,IT, JOBSTREET ,interview,jakarta,07/10/2024,,2024-10-09,0,USD 2880,Bachelor Degree,Pending
+APP-10235,CAND-5235,John Taylor,IT Support,IT,Indeed,Applied,Surabaya,08-27-2023,2023/09/08,2023-09-17,2, 4911 ,Bachelor Degree,Rejected
+APP-10236,CAND-5236,DAVID THOMAS,Data Analyst,Engineering,Indeed,Offer, Tangerang ,11-28-2024,,2024-12-23, 4,USD 4914,Bachelor Degree,accepted
+APP-10237,CAND-5237,michael white,IT Support,Product,Jobstreet,interview,Jakarta,21/01/2023,2023/01/22,2023-01-23, 3,$2915,bachelor degree,Pending
+APP-10238,CAND-5238,linda thomas,Data Analyst,Product,Indeed, HIRED ,Bandung,09/10/2024,2024/10/05,2024-10-03,4, 1745 ,bachelor degree,Accepted
+APP-10239,CAND-5239,MICHAEL THOMAS,UI/UX Designer,Engineering,Glints,Applied,Jakarta,2025-04-21,,,10,$4159,Master Degree,Accepted
+APP-10240,CAND-5240,Sarah Martin,Data Analyst,Engineering,linkedin,Applied,Jakarta,22/11/2024,2024/12/06,12/07/2024,5,$2329,Master Degree,Accepted
+APP-10241,CAND-5241,Anna Thomas,IT Support,IT,Jobstreet,Rejected,Bandng,03/03/2025,22-03-2025,2025-03-31,9,$775,bachelor degree,accepted
+APP-10242,CAND-5242,DAVID JOHNSON,Data Analyst,Operations,Jobstreet,interview,jakarta,2023-08-05,15-08-2023,08/30/2023,10, 2916 ,Master Degree,Rejected
+APP-10243,CAND-5243,CHRIS WHITE,Software Engineer,IT, JOBSTREET ,Interview,Surabaya,2024-10-27,26-10-2024,2024-11-06, 2,$2978, Bachelor's ,Accepted
+APP-10244,CAND-5244,ANNA SMITH,Project Manager,Data,LinkedIn,Rejected,jakarta,01/01/2024,28-12-2023,01/09/2024, 2, 4713 ,Master Degree,accepted
+APP-10245,CAND-5245,Chris Taylor,Data Analyst,Operations,LinkedIn,interview,Bekasi,2023-02-13,23-02-2023,03/05/2023,7,USD 3428, Bachelor's ,accepted
+APP-10246,CAND-5246,Linda Anderson,Data Analyst,Engineering,LinkedIn,Rejected,Bandung,08-20-2023,,08/21/2023,10,$2132,bachelor degree,Accepted
+APP-10247,CAND-5247,Chris Brown,DevOps Engineer,Data,Referral,Rejected,Jakarta,2023-05-07,07-05-2023,,1,$3079,,accepted
+APP-10248,CAND-5248,SARAH WHITE,Data Analyst,IT,Jobstreet,interview,Tangerang,2023-06-28,2023/07/12,2023-07-09,4,USD 4931,bachelor degree,accepted
+APP-10249,CAND-5249,ANNA THOMAS,QA Engineer,Data,Glints,Applied,Surabaya,04-05-2025,2025/04/19,04/26/2025,1, 2509 ,Master Degree,accepted
+APP-10250,CAND-5250,Michael Taylor,Project Manager,IT,LinkedIn,interview,Bandung,2024-04-11,26-04-2024,05/01/2024, 6, 2617 ,Master Degree,
+APP-10251,CAND-5251,john white,Business Analyst,Engineering,Jobstreet, HIRED ,jakarta,08-08-2024,12-08-2024,, 6, 4196 ,bachelor degree,Accepted
+APP-10252,CAND-5252,Anna Martin,IT Support,Product,linkedin,Hired,Surabaya,09-02-2024,20-09-2024,10/05/2024,4,USD 4180, Bachelor's ,Pending
+APP-10253,CAND-5253,MICHAEL BROWN,UI/UX Designer,IT,Jobstreet, HIRED ,Bandng,26/04/2025,,05/11/2025,8,$2141,bachelor degree,accepted
+APP-10254,CAND-5254,David Thomas,DevOps Engineer,IT,LinkedIn,Interview,Bandung,02-11-2023,2023/02/19,2023-02-18,6,USD 2419,Master Degree,Pending
+APP-10255,CAND-5255,Robert Smith,Software Engineer,Operations,Jobstreet, HIRED ,Bandung,2024-10-20,2024/10/20,,6, 1278 ,bachelor degree,Pending
+APP-10256,CAND-5256,Anna Martin,IT Support,Product,Jobstreet,Applied, Tangerang ,2023-09-20,23-09-2023,10/05/2023, 3,USD 892, Bachelor's ,Pending
+APP-10257,CAND-5257,Anna Smith,Software Engineer,Operations, JOBSTREET ,Interview,Bekasi,15/10/2023,2023/10/13,, 7,$4268, Bachelor's ,Rejected
+APP-10258,CAND-5258,Anna Thomas,Data Analyst,Operations,Indeed,interview,Bandung,08-01-2024,,08/06/2024,4, 4700 ,,accepted
+APP-10259,CAND-5259,Michael Johnson,UI/UX Designer,IT,Indeed,Offer,Bandung,2024-03-12,2024/04/05,04/20/2024,10, 2603 ,,Rejected
+APP-10260,CAND-5260,john smith,DevOps Engineer,Data,Indeed,interview, Tangerang ,2025-03-20,2025/04/14,,5,USD 967, Bachelor's ,Accepted
+APP-10261,CAND-5261,Sarah Taylor,QA Engineer,Product,Glints,Applied,Bekasi,25/09/2023,,,5, 3603 ,bachelor degree,Rejected
+APP-10262,CAND-5262,SARAH MARTIN,Software Engineer,IT,Referral, HIRED ,Jakarta,04-20-2024,2024/05/09,,5,$567,Master Degree,Pending
+APP-10263,CAND-5263,Sarah Taylor,UI/UX Designer,Operations,Jobstreet,Hired,jakarta,27/03/2023,,, 5,$1550,Bachelor Degree,accepted
+APP-10264,CAND-5264,Chris Martin,Business Analyst,Operations,Indeed,Applied,jakarta,2023-07-13,2023/07/26,2023-07-29,1, 2946 , Bachelor's ,accepted
+APP-10265,CAND-5265,Jessica Martin,Project Manager,Data,Jobstreet, HIRED ,Bekasi,01/05/2023,,,7, 3393 , Bachelor's ,
+APP-10266,CAND-5266,Michael Taylor,Data Analyst,Data,Indeed,Offer, Tangerang ,2024-09-06,2024/09/04,2024-09-04,8, 1021 ,Master Degree,Pending
+APP-10267,CAND-5267,JOHN THOMAS,UI/UX Designer,Engineering,Jobstreet,Offer,jakarta,09-17-2024,2024/09/17,09/19/2024,0, 2480 , Bachelor's ,accepted
+APP-10268,CAND-5268,Linda Anderson,Project Manager,Engineering,Glints,Applied,Surabaya,25/09/2024,2024/10/20,10/21/2024,2,$862,Master Degree,Accepted
+APP-10269,CAND-5269,David Brown,QA Engineer,IT,Jobstreet,interview,Bandung,2024-12-25,23-12-2024,,5,$4305,,
+APP-10270,CAND-5270,Michael White,UI/UX Designer,IT,Indeed,Interview,Bekasi,2025-01-27,2025/02/13,02/19/2025, 1,USD 1646,Master Degree,Pending
+APP-10271,CAND-5271,DAVID WHITE,Business Analyst,Product,LinkedIn, HIRED ,Surabaya,02-07-2023,06-02-2023,2023-02-06, 1,$3357, Bachelor's ,Accepted
+APP-10272,CAND-5272,Emily Taylor,Data Analyst,IT,linkedin,Applied,Surabaya,25/02/2025,2025/02/22,02/20/2025,3,USD 4099, Bachelor's ,Pending
+APP-10273,CAND-5273,Anna Thomas,UI/UX Designer,Operations,linkedin,Applied,Tangerang,2024-08-10,2024/08/19,2024-08-19,6,$671,Bachelor Degree,Rejected
+APP-10274,CAND-5274,Robert Taylor,Data Analyst,Operations, JOBSTREET ,Offer,Jakarta,10/04/2025,,2025-04-16,8,USD 874,Master Degree,accepted
+APP-10275,CAND-5275,John Brown,Business Analyst,Operations,Glints,Hired,Surabaya,06-29-2023,19-07-2023,, 4,$947,Bachelor Degree,Rejected
+APP-10276,CAND-5276,Michael Thomas,UI/UX Designer,Product, JOBSTREET ,Applied,Bandung,2024-10-05,,10/17/2024,7,$1223,Bachelor Degree,Rejected
+APP-10277,CAND-5277,Chris Anderson,Project Manager,Engineering,Referral, HIRED ,jakarta,2024-01-20,,02/01/2024,9, 753 ,bachelor degree,Pending
+APP-10278,CAND-5278,Emily Taylor,UI/UX Designer,Engineering,Referral,interview,Jakarta,14/08/2024,24-08-2024,, 9,USD 1250,bachelor degree,Rejected
+APP-10279,CAND-5279,DAVID MARTIN,Software Engineer,Data,Indeed, HIRED , Tangerang ,09-08-2024,2024/09/16,, 4,$3109,Bachelor Degree,Accepted
+APP-10280,CAND-5280,Linda Taylor,Project Manager,Data,linkedin, HIRED ,Tangerang,2024-01-15,2024/02/04,2024-02-17,3, 4686 , Bachelor's ,accepted
+APP-10281,CAND-5281,Jessica Taylor,Business Analyst,Operations,Referral,Interview,jakarta,05/03/2023,03-03-2023,03/06/2023, 2,USD 1085,Bachelor Degree,Pending
+APP-10282,CAND-5282,Chris Thomas,Business Analyst,Engineering,Indeed, HIRED ,Bandung,2025-03-06,13-03-2025,03/16/2025, 9, 2251 ,Master Degree,Rejected
+APP-10283,CAND-5283,Linda Johnson,Project Manager,Engineering,Indeed,Hired,Tangerang,2024-07-26,,2024-08-16,3,$2046,,accepted
+APP-10284,CAND-5284,Jessica Smith,QA Engineer,IT, JOBSTREET ,Interview,Bekasi,01-29-2024,2024/01/27,2024-01-30,4,USD 2552, Bachelor's ,
+APP-10285,CAND-5285,JOHN MARTIN,Business Analyst,Product,Jobstreet,Hired,jakarta,07/05/2024,,05/29/2024,0,USD 2215, Bachelor's ,accepted
+APP-10286,CAND-5286,Linda Anderson,UI/UX Designer,Engineering,Jobstreet,interview,Surabaya,15/01/2023,04-02-2023,02/17/2023,7, 3114 ,Bachelor Degree,
+APP-10287,CAND-5287,MICHAEL SMITH,Project Manager,Operations,linkedin,Applied,Surabaya,2025-04-22,2025/05/02,2025-05-17,2, 796 ,Bachelor Degree,accepted
+APP-10288,CAND-5288,chris thomas,QA Engineer,Operations,Indeed,interview,Bandng,2025-02-05,,03/01/2025,7,USD 2882,Bachelor Degree,Rejected
+APP-10289,CAND-5289,Linda Anderson,Project Manager,Product,Indeed, HIRED ,jakarta,2023-03-08,02-04-2023,,7,$598,Bachelor Degree,Rejected
+APP-10290,CAND-5290,Robert Anderson,QA Engineer,Engineering,Referral,Applied,Bekasi,04/03/2024,12-03-2024,,3,$721,Bachelor Degree,Accepted
+APP-10291,CAND-5291,SARAH JOHNSON,IT Support,Engineering,Indeed, HIRED ,Bekasi,2025-01-21,,02/12/2025, 5, 816 ,,accepted
+APP-10292,CAND-5292,Chris Thomas,DevOps Engineer,Engineering, JOBSTREET ,interview,Tangerang,2024-01-03,2024/01/17,, 6, 2816 ,Master Degree,Rejected
+APP-10293,CAND-5293,David Johnson,IT Support,IT,Referral,Interview,Bandung,08/06/2023,,2023-06-22,9, 1277 ,Bachelor Degree,
+APP-10294,CAND-5294,Sarah Thomas,UI/UX Designer,Operations,Indeed,Interview,Bekasi,26/04/2024,,, 3,$4542, Bachelor's ,Accepted
+APP-10295,CAND-5295,Sarah Johnson,QA Engineer,Engineering,Glints,Interview, Tangerang ,02-15-2023,07-03-2023,2023-03-19,8, 1950 ,Master Degree,
+APP-10296,CAND-5296,Emily Johnson,Software Engineer,Product,Jobstreet,Applied,Surabaya,2024-11-26,13-12-2024,, 3, 3214 ,Bachelor Degree,Pending
+APP-10297,CAND-5297,Chris Taylor,QA Engineer,Operations,Indeed,Interview,Surabaya,05-31-2024,2024/05/28,, 5,$3800,bachelor degree,Pending
+APP-10298,CAND-5298,Robert Taylor,Software Engineer,Engineering,Jobstreet,Applied,Bandng,2024-11-09,,2024-11-27,6, 851 ,Bachelor Degree,Rejected
+APP-10299,CAND-5299,David Taylor,Software Engineer,Engineering,Referral, HIRED ,jakarta,2024-10-17,12-10-2024,2024-10-24,8, 4541 ,bachelor degree,Accepted
+APP-10300,CAND-5300,Robert Anderson,Data Analyst,Engineering,Referral,Offer,Tangerang,14/12/2023,25-12-2023,2023-12-22,2,USD 3295,Bachelor Degree,accepted
+APP-10301,CAND-5301,Sarah Smith,UI/UX Designer,IT,Referral,Hired,Surabaya,03/02/2024,,,2, 4068 ,Bachelor Degree,
+APP-10302,CAND-5302,Linda Taylor,UI/UX Designer,Engineering, JOBSTREET ,Hired,Bandng,01-21-2024,,02/02/2024, 9,$3696,,Accepted
+APP-10303,CAND-5303,Sarah Anderson,IT Support,IT,linkedin,Applied,Jakarta,2023-06-15,,2023-07-11,6, 2635 ,bachelor degree,Pending
+APP-10304,CAND-5304,Linda Thomas,IT Support,Product,Jobstreet,Rejected,Bandng,02-25-2025,05-03-2025,,9,USD 4922,bachelor degree,Accepted
+APP-10305,CAND-5305,David Johnson,IT Support,Product, JOBSTREET ,Rejected,Bandung,2023-01-10,,2023-02-07, 8, 2429 ,Bachelor Degree,
+APP-10306,CAND-5306,Jessica Taylor,Data Analyst,IT,linkedin,interview,Jakarta,02-11-2023,,2023-03-03,0, 1513 , Bachelor's ,accepted
+APP-10307,CAND-5307,Emily Anderson,Business Analyst,Product,LinkedIn,interview,Jakarta,2024-07-18,09-08-2024,08/18/2024,4,$1049, Bachelor's ,Pending
+APP-10308,CAND-5308,Linda Smith,Software Engineer,Operations,Glints,Applied,jakarta,08-06-2023,24-08-2023,,0,$4660,Bachelor Degree,accepted
+APP-10309,CAND-5309,Michael Anderson,QA Engineer,IT,Glints,Applied,Surabaya,03-06-2023,2023/03/18,04/02/2023, 1, 4632 ,Master Degree,accepted
+APP-10310,CAND-5310,robert thomas,QA Engineer,Data,Glints,interview,Bekasi,01-17-2025,2025/01/19,02/02/2025,8,USD 4276,,
+APP-10311,CAND-5311,Michael Martin,Software Engineer,Operations, JOBSTREET ,Rejected,Bandung,05-02-2024,2024/05/11,,0,USD 3356, Bachelor's ,Rejected
+APP-10312,CAND-5312,Emily Taylor,Data Analyst,Product,Glints,interview,Tangerang,2023-04-02,2023/04/26,2023-05-11, 0,$1056,Master Degree,accepted
+APP-10313,CAND-5313,Robert Smith,DevOps Engineer,Operations,linkedin, HIRED ,Bekasi,06-28-2024,,2024-07-17,7,$824,Bachelor Degree,
+APP-10314,CAND-5314,John Smith,DevOps Engineer,IT,Glints, HIRED ,Bandng,2023-02-18,,03/04/2023,10, 1269 ,bachelor degree,Rejected
+APP-10315,CAND-5315,David White,DevOps Engineer,Product,linkedin,Hired,Tangerang,12/02/2024,,2024-03-15, 5, 2194 ,bachelor degree,Accepted
+APP-10316,CAND-5316,Jessica Taylor,DevOps Engineer,Engineering,linkedin,interview,Bandung,12/01/2025,2025/01/19,01/21/2025, 5,USD 4026,,
+APP-10317,CAND-5317,Emily Taylor,Project Manager,Product, JOBSTREET , HIRED ,Bandng,01-17-2024,2024/02/05,2024-02-04,4, 3517 ,,accepted
+APP-10318,CAND-5318,Robert Anderson,QA Engineer,Engineering,linkedin,Hired,Tangerang,17/10/2024,30-10-2024,2024-11-02,5, 4510 ,bachelor degree,Accepted
+APP-10319,CAND-5319,Emily Johnson,Business Analyst,Product,Jobstreet,Applied,jakarta,12/01/2023,,,9,USD 3169, Bachelor's ,Rejected
+APP-10320,CAND-5320,robert brown,Project Manager,Data, JOBSTREET ,interview,Bandung,04-03-2023,,, 3, 1336 ,bachelor degree,accepted
+APP-10321,CAND-5321,Jessica Johnson,UI/UX Designer,Data,Indeed,interview,Bekasi,08-15-2024,2024/08/23,2024-08-26,0,USD 1247,bachelor degree,Pending
+APP-10322,CAND-5322,John Taylor,DevOps Engineer,Data,Glints,Hired,Tangerang,2023-03-25,2023/04/02,2023-04-09,5,$2497,Master Degree,Rejected
+APP-10323,CAND-5323,Jessica Brown,DevOps Engineer,Data,Referral,Applied,Tangerang,07-18-2023,09-08-2023,08/13/2023,2, 2194 , Bachelor's ,accepted
+APP-10324,CAND-5324,Linda Thomas,UI/UX Designer,Data,linkedin,interview,jakarta,2023-01-06,2023/01/08,,2,USD 4898,Bachelor Degree,Pending
+APP-10325,CAND-5325,Chris Taylor,Project Manager,Product,Referral,Offer,jakarta,2023-07-29,,2023-08-10,0,$4777,,accepted
+APP-10326,CAND-5326,Anna Thomas,Software Engineer,IT,Referral,Rejected,Bandng,21/04/2024,,2024-05-10,9,$766,,
+APP-10327,CAND-5327,David Martin,Business Analyst,Engineering,LinkedIn,Interview,Tangerang,06-06-2023,10-06-2023,, 4, 3725 ,Bachelor Degree,Accepted
+APP-10328,CAND-5328,Robert Brown,Data Analyst,IT,linkedin, HIRED ,jakarta,24/01/2024,,2024-02-22,6, 1535 ,bachelor degree,Pending
+APP-10329,CAND-5329,Robert White,IT Support,Operations,Indeed,Offer,Tangerang,15/11/2024,,,4,$4852,Master Degree,accepted
+APP-10330,CAND-5330,david white,QA Engineer,Engineering,LinkedIn,Applied,jakarta,2024-07-12,,, 9,USD 588,bachelor degree,accepted
+APP-10331,CAND-5331,Robert Anderson,Software Engineer,Data,linkedin, HIRED ,Surabaya,22/03/2025,2025/04/05,,10, 4289 ,Master Degree,Rejected
+APP-10332,CAND-5332,David Brown,Project Manager,Operations,LinkedIn,interview,Bandung,02-20-2024,,2024-03-09,4,$2270,Bachelor Degree,Accepted
+APP-10333,CAND-5333,John Johnson,QA Engineer,Operations,Jobstreet,Applied,Surabaya,09-20-2024,,,4, 1111 ,Master Degree,Accepted
+APP-10334,CAND-5334,Michael Taylor,Software Engineer,Operations,Glints,Offer,Bandng,03-21-2025,26-03-2025,, 10,USD 843, Bachelor's ,
+APP-10335,CAND-5335,Emily Martin,Business Analyst,IT,LinkedIn,Interview,jakarta,2023-01-23,28-01-2023,01/29/2023,0,USD 4592,Master Degree,Pending
+APP-10336,CAND-5336,Emily Anderson,IT Support,Engineering,Glints,Offer,Surabaya,09-05-2023,,09/03/2023,3,USD 2801,bachelor degree,Accepted
+APP-10337,CAND-5337,Robert Taylor,IT Support,Operations,Jobstreet,Hired, Tangerang ,04-29-2023,2023/05/14,2023-05-19, 6, 1813 ,bachelor degree,accepted
+APP-10338,CAND-5338,Robert Martin,Data Analyst,Engineering,Glints,Offer,Bandng,12/01/2025,2025/01/12,2025-01-19,8,USD 852,Master Degree,Rejected
+APP-10339,CAND-5339,Sarah Thomas,Data Analyst,Operations,Jobstreet,Offer,Bandng,12-08-2023,14-12-2023,12/13/2023,7, 935 ,bachelor degree,accepted
+APP-10340,CAND-5340,David Taylor,QA Engineer,Data,linkedin,Applied,jakarta,2023-02-22,2023/02/17,02/23/2023, 4, 3397 ,bachelor degree,Rejected
+APP-10341,CAND-5341,Sarah Martin,Data Analyst,IT,linkedin,Interview,jakarta,2023-01-24,2023/01/22,2023-01-27,6,USD 4192,,
+APP-10342,CAND-5342,Michael Martin,Project Manager,Product, JOBSTREET ,Hired,Bandung,07-20-2024,,2024-08-15, 7, 3859 ,Bachelor Degree,Accepted
+APP-10343,CAND-5343,Anna Thomas,QA Engineer,Operations,Jobstreet,interview,Tangerang,28/03/2024,2024/04/20,2024-05-04, 8,$873,Master Degree,Pending
+APP-10344,CAND-5344,Robert Taylor,DevOps Engineer,Operations,LinkedIn,Interview,Bekasi,05-15-2024,,2024-05-15,8,$3342,,Pending
+APP-10345,CAND-5345,David Brown,UI/UX Designer,Engineering, JOBSTREET ,Applied,Jakarta,06-08-2023,2023/06/27,2023-07-04,3, 3191 ,,Accepted
+APP-10346,CAND-5346,David Taylor,DevOps Engineer,IT,Indeed,interview, Tangerang ,02/02/2025,2025/01/30,,3,$1181,,Pending
+APP-10347,CAND-5347,linda johnson,UI/UX Designer,Data,linkedin,interview,Jakarta,23/01/2024,,2024-02-04,8, 2907 , Bachelor's ,Pending
+APP-10348,CAND-5348,Linda Taylor,QA Engineer,Data, JOBSTREET ,Rejected,Bekasi,2023-09-06,,,4,$3970,Master Degree,Pending
+APP-10349,CAND-5349,Chris Brown,QA Engineer,Product,Referral, HIRED ,Surabaya,08-06-2023,05-08-2023,08/14/2023,4, 4159 , Bachelor's ,Rejected
+APP-10350,CAND-5350,CHRIS ANDERSON,UI/UX Designer,Operations,Glints,Applied,Tangerang,2024-09-21,29-09-2024,, 4,USD 1008,,accepted
+APP-10351,CAND-5351,Michael Anderson,UI/UX Designer,IT,linkedin,Offer,Jakarta,07-30-2023,,2023-08-12, 0,$2763, Bachelor's ,Rejected
+APP-10352,CAND-5352,Sarah Johnson,DevOps Engineer,IT,Indeed,Applied,Bandng,2023-11-17,2023/12/04,,0,$4801,Bachelor Degree,Rejected
+APP-10353,CAND-5353,Emily Taylor,Project Manager,Operations,Jobstreet, HIRED ,Tangerang,2024-06-08,2024/06/15,,4, 1318 ,bachelor degree,Pending
+APP-10354,CAND-5354,Chris Johnson,DevOps Engineer,Product,Referral,Applied,Bandung,2024-02-17,22-02-2024,2024-03-04,7,USD 3667,Master Degree,accepted
+APP-10355,CAND-5355,Robert White,DevOps Engineer,Product,Indeed,Offer,Tangerang,2023-02-24,2023/02/19,,6, 4851 ,Master Degree,Accepted
+APP-10356,CAND-5356,Anna Smith,Software Engineer,Data,Jobstreet,Interview,Bandung,16/10/2024,,,10,USD 685,,
+APP-10357,CAND-5357,Emily White,Business Analyst,IT,linkedin,Interview,Bandng,06-20-2024,2024/06/29,07/12/2024, 6, 1698 ,Bachelor Degree,Pending
+APP-10358,CAND-5358,John White,QA Engineer,Data,linkedin,Hired,Tangerang,02/02/2023,2023/02/13,,3, 2178 ,Bachelor Degree,Rejected
+APP-10359,CAND-5359,DAVID MARTIN,UI/UX Designer,Operations,linkedin,Hired, Tangerang ,2023-05-23,2023/06/04,06/13/2023,0,USD 4948,,Accepted
+APP-10360,CAND-5360,Chris Smith,UI/UX Designer,Product,linkedin,Applied,jakarta,17/08/2023,,2023-08-18,8,$4550,bachelor degree,Pending
+APP-10361,CAND-5361,Chris Johnson,QA Engineer,Engineering,linkedin,Interview,Tangerang,2023-07-08,13-07-2023,07/28/2023, 6, 1972 ,Master Degree,Pending
+APP-10362,CAND-5362,Emily Brown,Data Analyst,Operations, JOBSTREET ,Offer,Jakarta,01/10/2024,2024/10/14,, 10, 2871 , Bachelor's ,Pending
+APP-10363,CAND-5363,John Martin,Software Engineer,IT, JOBSTREET ,interview,Jakarta,08-27-2023,2023/09/13,,1, 2340 , Bachelor's ,accepted
+APP-10364,CAND-5364,Chris Brown,QA Engineer,Operations, JOBSTREET ,Hired,Tangerang,2025-03-16,10-04-2025,2025-04-20,6,USD 4645,Bachelor Degree,Rejected
+APP-10365,CAND-5365,Chris Brown,Data Analyst,IT, JOBSTREET ,Interview,Bandng,2024-06-19,,2024-06-29,6, 4079 ,Master Degree,Pending
+APP-10366,CAND-5366,Robert Taylor,Project Manager,Engineering,Jobstreet,Interview, Tangerang ,10/11/2023,06-11-2023,2023-11-04,5, 1504 ,bachelor degree,Rejected
+APP-10367,CAND-5367,anna smith,UI/UX Designer,Engineering,linkedin,Hired,Surabaya,2023-01-15,29-01-2023,2023-02-03, 6,USD 3695, Bachelor's ,Pending
+APP-10368,CAND-5368,Linda Thomas,QA Engineer,Product, JOBSTREET ,Interview,Bekasi,09/04/2024,2024/04/04,,1,USD 3725,Master Degree,Rejected
+APP-10369,CAND-5369,Robert White,UI/UX Designer,Engineering,Indeed,Interview, Tangerang ,2023-02-11,02-03-2023,03/03/2023, 9,USD 3000,,accepted
+APP-10370,CAND-5370,david smith,QA Engineer,Operations,Jobstreet,Interview, Tangerang ,17/10/2023,,, 4,USD 1988,bachelor degree,accepted
+APP-10371,CAND-5371,David Johnson,QA Engineer,IT,Indeed,Applied,Bandng,05-18-2024,2024/05/19,2024-05-20,9, 4377 ,bachelor degree,Accepted
+APP-10372,CAND-5372,Anna Thomas,DevOps Engineer,Operations,LinkedIn,Applied, Tangerang ,2023-11-23,2023/11/23,11/22/2023,2,$4694,Master Degree,Pending
+APP-10373,CAND-5373,Emily Brown,QA Engineer,Data,Jobstreet,interview,Tangerang,15/04/2025,2025/05/06,2025-05-20,3,USD 2014,,accepted
+APP-10374,CAND-5374,Anna Smith,QA Engineer,Engineering,Indeed,Rejected,jakarta,26/02/2025,01-03-2025,,3, 2296 ,bachelor degree,Pending
+APP-10375,CAND-5375,Linda White,UI/UX Designer,Data,Jobstreet,Hired, Tangerang ,06-05-2023,2023/06/18,07/02/2023,3, 1361 ,Bachelor Degree,
+APP-10376,CAND-5376,emily smith,Business Analyst,IT,Jobstreet,Hired,Surabaya,2023-12-27,2024/01/03,01/14/2024,3,USD 3165,Master Degree,
+APP-10377,CAND-5377,John Smith,Business Analyst,Operations,Indeed,Hired,Bandng,23/07/2024,2024/07/23,,5, 2087 ,Master Degree,Pending
+APP-10378,CAND-5378,DAVID THOMAS,QA Engineer,Operations,Indeed, HIRED ,Bandng,10-24-2024,,,0,USD 2708,,accepted
+APP-10379,CAND-5379,Robert Martin,Software Engineer,Product,Referral,interview,Bekasi,07-15-2024,,07/19/2024,8,$1321, Bachelor's ,Accepted
+APP-10380,CAND-5380,Emily Taylor,Data Analyst,Data, JOBSTREET ,Rejected,Bekasi,23/02/2023,2023/02/27,2023-03-09, 1, 508 ,bachelor degree,Pending
+APP-10381,CAND-5381,Sarah Thomas,UI/UX Designer,Product,LinkedIn, HIRED ,jakarta,14/04/2025,,2025-04-25,1, 662 ,Master Degree,Pending
+APP-10382,CAND-5382,John Smith,Business Analyst,IT,Referral,Offer,Bandung,04-08-2024,,04/08/2024,7,$4165,Master Degree,Accepted
+APP-10383,CAND-5383,Linda Brown,Data Analyst,Product,Jobstreet,Rejected,Bandng,2024-05-02,29-04-2024,, 3, 2805 ,Master Degree,
+APP-10384,CAND-5384,Michael Smith,Data Analyst,Operations,linkedin,Hired,Tangerang,01-22-2024,19-01-2024,2024-01-25,5, 4608 ,bachelor degree,Rejected
+APP-10385,CAND-5385,LINDA WHITE,Software Engineer,Data,Indeed,Applied,Surabaya,2023-01-29,12-02-2023,2023-02-21, 9, 746 ,,Pending
+APP-10386,CAND-5386,Anna White,Project Manager,Data,linkedin,Offer, Tangerang ,01-14-2023,12-01-2023,01/12/2023,7, 929 ,Bachelor Degree,Accepted
+APP-10387,CAND-5387,Michael White,Project Manager,IT, JOBSTREET ,interview,Bandung,11/09/2024,16-09-2024,09/15/2024,5,$1126,,
+APP-10388,CAND-5388,ANNA TAYLOR,DevOps Engineer,IT,Glints,interview,Bandung,07-02-2024,2024/07/20,,1,$925,,
+APP-10389,CAND-5389,Michael Johnson,UI/UX Designer,IT,LinkedIn,Offer,Bekasi,12/08/2024,2024/08/14,, 10,USD 3866,,Pending
+APP-10390,CAND-5390,Chris White,Project Manager,Data,Jobstreet,Offer,Bandng,02-04-2024,2024/02/22,,4,USD 742, Bachelor's ,Accepted
+APP-10391,CAND-5391,CHRIS WHITE,Business Analyst,Product, JOBSTREET ,Applied,Bekasi,2025-04-26,,05/12/2025, 7,$3941,Bachelor Degree,Accepted
+APP-10392,CAND-5392,linda smith,DevOps Engineer,Operations, JOBSTREET ,Hired,Surabaya,31/08/2024,2024/08/30,2024-08-28, 6,$2603,bachelor degree,Pending
+APP-10393,CAND-5393,Sarah Taylor,Project Manager,IT,Glints, HIRED , Tangerang ,10-19-2024,30-10-2024,,9,$3078,bachelor degree,Accepted
+APP-10394,CAND-5394,Jessica Anderson,UI/UX Designer,Data,Referral,Interview,Bekasi,2023-01-16,2023/01/24,01/25/2023,5, 888 ,,accepted
+APP-10395,CAND-5395,Emily Anderson,Project Manager,Data,Jobstreet,Hired,Bandung,2023-10-19,,2023-10-29,5,$868, Bachelor's ,accepted
+APP-10396,CAND-5396,Sarah Anderson,IT Support,Engineering,Glints,Offer,Tangerang,2025-03-18,,04/17/2025, 8, 3473 ,Bachelor Degree,Rejected
+APP-10397,CAND-5397,EMILY JOHNSON,DevOps Engineer,Data,Glints,Applied,Bandung,01-22-2024,2024/01/18,, 3,USD 4126,Master Degree,
+APP-10398,CAND-5398,DAVID TAYLOR,IT Support,Engineering, JOBSTREET ,interview,Jakarta,2023-01-20,,2023-02-07, 9,$3187,Bachelor Degree,accepted
+APP-10399,CAND-5399,EMILY WHITE,Business Analyst,Product,linkedin, HIRED ,Surabaya,2024-05-16,18-05-2024,05/31/2024,6,USD 2206, Bachelor's ,Accepted
+APP-10400,CAND-5400,Sarah Brown,QA Engineer,Operations,Indeed,Applied,Surabaya,28/07/2023,17-08-2023,, 7,$3786,Bachelor Degree,Pending
+APP-10401,CAND-5401,Linda White,UI/UX Designer,Operations,LinkedIn,Hired,Bandung,18/05/2024,2024/05/31,,9,$4630,bachelor degree,accepted
+APP-10402,CAND-5402,Michael Johnson,UI/UX Designer,Product,Jobstreet,Rejected,Surabaya,2023-10-24,06-11-2023,11/16/2023, 2, 1316 ,Bachelor Degree,Accepted
+APP-10403,CAND-5403,michael brown,Project Manager,IT,linkedin,interview,jakarta,2024-10-08,19-10-2024,,1,$2028,Master Degree,Rejected
+APP-10404,CAND-5404,JESSICA SMITH,Software Engineer,Engineering, JOBSTREET ,Interview, Tangerang ,07-04-2023,29-07-2023,08/03/2023,8,$1611,Master Degree,
+APP-10405,CAND-5405,jessica martin,UI/UX Designer,Engineering,LinkedIn,Offer, Tangerang ,31/01/2024,12-02-2024,2024-02-21,7, 2730 ,bachelor degree,
+APP-10406,CAND-5406,David Taylor,Business Analyst,IT,LinkedIn,interview,Bekasi,2024-03-15,,2024-03-16, 6, 3848 ,bachelor degree,Accepted
+APP-10407,CAND-5407,David Taylor,Business Analyst,Engineering,Glints,interview,Jakarta,11/01/2024,24-01-2024,01/27/2024,0,$3479, Bachelor's ,Accepted
+APP-10408,CAND-5408,anna anderson,Data Analyst,IT,linkedin, HIRED ,Surabaya,2023-03-01,,03/17/2023, 7,$1857, Bachelor's ,accepted
+APP-10409,CAND-5409,Emily Brown,QA Engineer,Engineering,Indeed,Interview,Bekasi,2023-12-18,2023/12/17,2024-01-01,0,USD 4197,,Accepted
+APP-10410,CAND-5410,David Brown,Project Manager,Operations,Indeed,Hired,Bekasi,2024-12-20,,,5,$1470, Bachelor's ,accepted
+APP-10411,CAND-5411,Sarah White,Project Manager,Data,Glints,Applied,Tangerang,2025-02-22,19-03-2025,2025-03-17, 0,$2966,bachelor degree,Rejected
+APP-10412,CAND-5412,Anna White,IT Support,Data, JOBSTREET ,Interview,jakarta,09-16-2024,05-10-2024,2024-10-10,3,$4247, Bachelor's ,accepted
+APP-10413,CAND-5413,Jessica Brown,Software Engineer,Operations,LinkedIn, HIRED ,Bandng,26/12/2023,2023/12/25,12/26/2023,4,USD 4095,Bachelor Degree,Pending
+APP-10414,CAND-5414,John White,UI/UX Designer,Product,LinkedIn, HIRED ,jakarta,2025-03-28,2025/04/11,04/09/2025, 6,USD 2061, Bachelor's ,
+APP-10415,CAND-5415,Anna Brown,DevOps Engineer,Engineering,linkedin,Interview,Bekasi,18/03/2024,,03/23/2024,7,$4112,bachelor degree,accepted
+APP-10416,CAND-5416,Emily Smith,IT Support,Product,linkedin,interview,Bandng,14/11/2024,20-11-2024,, 10, 1337 , Bachelor's ,accepted
+APP-10417,CAND-5417,David Taylor,DevOps Engineer,Product,Glints,Rejected,Jakarta,10/01/2023,,2023-01-26,0, 2539 ,Bachelor Degree,Rejected
+APP-10418,CAND-5418,David Brown,Software Engineer,Engineering, JOBSTREET ,Hired, Tangerang ,2023-03-01,2023/03/15,03/30/2023, 1, 1102 ,bachelor degree,accepted
+APP-10419,CAND-5419,ROBERT MARTIN,Data Analyst,Operations,Indeed,Hired,Surabaya,12-29-2024,,, 3,$4829,bachelor degree,Rejected
+APP-10420,CAND-5420,David Brown,Project Manager,Product,linkedin,Applied,Bekasi,26/03/2024,,,5,USD 2481,Master Degree,Rejected
+APP-10421,CAND-5421,Robert Martin,DevOps Engineer,Data,Jobstreet,Applied,Tangerang,25/12/2023,2023/12/26,2023-12-24,3,$4054,bachelor degree,
+APP-10422,CAND-5422,jessica johnson,DevOps Engineer,Engineering, JOBSTREET ,Interview,jakarta,01/09/2024,,,3,$2062,bachelor degree,Pending
+APP-10423,CAND-5423,LINDA MARTIN,QA Engineer,Operations,Jobstreet,Applied, Tangerang ,2024-10-23,,11/19/2024,7, 1710 ,bachelor degree,Rejected
+APP-10424,CAND-5424,Anna White,Software Engineer,Engineering,Glints,Interview,Bandng,07-27-2023,,, 0,USD 3315,Master Degree,
+APP-10425,CAND-5425,John Taylor,Software Engineer,IT,LinkedIn,Interview,Surabaya,08-07-2024,,,6,$1195,Master Degree,accepted
+APP-10426,CAND-5426,John Martin,Project Manager,IT,Jobstreet,Rejected,Jakarta,07-17-2024,31-07-2024,2024-08-04, 4, 4502 ,bachelor degree,Rejected
+APP-10427,CAND-5427,Michael Thomas,Software Engineer,Operations, JOBSTREET , HIRED ,Jakarta,2024-12-10,2024/12/07,, 3,USD 2056, Bachelor's ,Pending
+APP-10428,CAND-5428,sarah white,Business Analyst,Operations,Glints,interview,Bekasi,27/10/2023,2023/11/14,, 10,$848,,Accepted
+APP-10429,CAND-5429,John White,IT Support,Operations,LinkedIn,Rejected,Jakarta,01-18-2025,,2025-01-26,6,USD 2206, Bachelor's ,Accepted
+APP-10430,CAND-5430,Emily Smith,Data Analyst,Engineering,Referral,Hired,Jakarta,11-02-2023,2023/11/12,2023-11-23,4,$3549,Master Degree,Pending
+APP-10431,CAND-5431,CHRIS JOHNSON,Data Analyst,Engineering,Glints,interview,jakarta,21/09/2024,,09/26/2024, 8,USD 4941,bachelor degree,accepted
+APP-10432,CAND-5432,john anderson,Project Manager,IT,Indeed, HIRED , Tangerang ,2024-08-20,,2024-09-18,9, 3333 ,bachelor degree,Accepted
+APP-10433,CAND-5433,Chris Smith,IT Support,Product, JOBSTREET ,Applied,Bandng,2023-05-24,,2023-05-18,0,$4474,Bachelor Degree,
+APP-10434,CAND-5434,Jessica Taylor,Software Engineer,Product,Glints,Rejected,Bandng,10-08-2023,20-10-2023,,0,USD 1750,Master Degree,Pending
+APP-10435,CAND-5435,ANNA TAYLOR,Software Engineer,IT,linkedin,Rejected,Bandng,12/03/2025,31-03-2025,2025-04-11, 1, 719 ,Bachelor Degree,Rejected
+APP-10436,CAND-5436,Emily Thomas,Project Manager,Engineering,Indeed,interview,jakarta,2024-06-08,29-06-2024,07/13/2024,0,USD 2205,bachelor degree,accepted
+APP-10437,CAND-5437,Chris Martin,IT Support,IT,LinkedIn,Interview,Tangerang,2024-07-24,2024/07/26,,9, 2964 ,Bachelor Degree,Rejected
+APP-10438,CAND-5438,Robert Johnson,Business Analyst,Product,Referral,Interview, Tangerang ,06-19-2023,,2023-06-26, 7,USD 4707,Master Degree,accepted
+APP-10439,CAND-5439,Robert Taylor,Project Manager,Data,Referral,Rejected,Bandung,16/09/2024,21-09-2024,09/25/2024,7,USD 2817,Master Degree,
+APP-10440,CAND-5440,David Thomas,IT Support,IT,Glints,interview,Jakarta,05-30-2023,2023/06/07,, 7,$3831,Master Degree,Rejected
+APP-10441,CAND-5441,Sarah Johnson,Software Engineer,IT,Indeed,Rejected,Tangerang,11/07/2023,,2023-07-26, 2,USD 4111, Bachelor's ,
+APP-10442,CAND-5442,robert brown,Software Engineer,Product,LinkedIn,Offer,Tangerang,08-22-2024,18-08-2024,, 0, 1368 ,bachelor degree,Rejected
+APP-10443,CAND-5443,Michael Anderson,DevOps Engineer,Data,Referral,Interview, Tangerang ,01-25-2024,13-02-2024,2024-02-14, 0,$3258, Bachelor's ,
+APP-10444,CAND-5444,Robert Martin,UI/UX Designer,Product,Indeed,Applied,Jakarta,03-06-2025,2025/03/04,03/02/2025,3,$2964, Bachelor's ,Rejected
+APP-10445,CAND-5445,Sarah Brown,Business Analyst,Data,Glints,Interview,Bandng,10/01/2023,2023/01/14,01/25/2023, 9, 1647 , Bachelor's ,
+APP-10446,CAND-5446,John Johnson,Business Analyst,Data,Jobstreet,Hired,Bandng,2025-01-12,27-01-2025,2025-02-03,1,$4659,Master Degree,
+APP-10447,CAND-5447,Robert Smith,Software Engineer,Operations,Glints,Offer, Tangerang ,30/11/2024,10-12-2024,,2, 1210 ,bachelor degree,Accepted
+APP-10448,CAND-5448,Anna Taylor,DevOps Engineer,Product,Glints,Rejected,Surabaya,2025-04-24,,2025-04-23,4,$878,,Pending
+APP-10449,CAND-5449,Robert Taylor,UI/UX Designer,Operations, JOBSTREET ,Applied, Tangerang ,03-29-2024,2024/03/25,03/22/2024, 2,$4600,Bachelor Degree,Rejected
+APP-10450,CAND-5450,Anna Thomas,Business Analyst,Product,Referral,Interview, Tangerang ,2024-08-24,11-09-2024,09/17/2024,1, 569 ,bachelor degree,Accepted
+APP-10451,CAND-5451,David Smith,Project Manager,Product,Jobstreet,Hired,Surabaya,13/01/2025,2025/02/03,2025-02-04,1, 2896 ,bachelor degree,Rejected
+APP-10452,CAND-5452,David Taylor,UI/UX Designer,IT,LinkedIn,Hired,Surabaya,2024-07-19,07-08-2024,2024-08-14,10, 628 ,bachelor degree,Pending
+APP-10453,CAND-5453,DAVID THOMAS,IT Support,Operations, JOBSTREET ,Offer,Bandung,05/02/2024,2024/02/14,02/29/2024,4,$2744,Master Degree,
+APP-10454,CAND-5454,Michael Smith,DevOps Engineer,Product,Referral,interview, Tangerang ,03-13-2023,2023/03/26,03/24/2023, 0,$4093,bachelor degree,Accepted
+APP-10455,CAND-5455,Chris Taylor,Software Engineer,Operations,linkedin, HIRED ,Bekasi,2025-02-06,14-02-2025,02/16/2025, 6,$782,Master Degree,
+APP-10456,CAND-5456,CHRIS BROWN,UI/UX Designer,Operations,LinkedIn,Applied,Tangerang,2023-06-07,,06/17/2023, 4,USD 1947,Master Degree,Pending
+APP-10457,CAND-5457,Anna Smith,Software Engineer,Engineering,linkedin,Applied, Tangerang ,25/09/2023,2023/09/23,2023-09-27, 10,$3235,,Accepted
+APP-10458,CAND-5458,Anna Anderson,Data Analyst,Data,Jobstreet,interview,Bekasi,2024-04-03,10-04-2024,04/13/2024, 5, 2955 , Bachelor's ,accepted
+APP-10459,CAND-5459,emily martin,Business Analyst,Product,Glints,Hired,Bandung,11/01/2025,2025/01/17,, 0,$4618, Bachelor's ,
+APP-10460,CAND-5460,Chris Taylor,Data Analyst,Engineering,Jobstreet, HIRED ,Bandung,11-10-2023,,2023-12-06, 7, 3602 ,Bachelor Degree,accepted
+APP-10461,CAND-5461,Anna Thomas,DevOps Engineer,Data,LinkedIn, HIRED ,Bekasi,2025-03-18,13-03-2025,2025-03-24,6,USD 3815,Master Degree,Rejected
+APP-10462,CAND-5462,Jessica Thomas,Business Analyst,Engineering,Jobstreet,interview,Bekasi,04-14-2024,,04/23/2024, 6, 3317 ,Bachelor Degree,Accepted
+APP-10463,CAND-5463,Chris Smith,UI/UX Designer,Engineering,linkedin,interview,Tangerang,05-22-2024,24-05-2024,, 6, 2151 , Bachelor's ,Accepted
+APP-10464,CAND-5464,john johnson,Business Analyst,Operations,Jobstreet,Interview, Tangerang ,2024-04-04,,, 6,$4665,Master Degree,Pending
+APP-10465,CAND-5465,Chris Smith,Data Analyst,IT,Glints,interview,Tangerang,25/09/2024,07-10-2024,2024-10-14,4,$3832,,Accepted
+APP-10466,CAND-5466,EMILY SMITH,DevOps Engineer,IT,Glints,interview,jakarta,12-30-2023,,, 5,USD 2550,Bachelor Degree,Accepted
+APP-10467,CAND-5467,Chris Taylor,DevOps Engineer,Engineering,Indeed,Interview,jakarta,11-09-2023,2023/11/27,2023-12-05,8, 1061 ,,accepted
+APP-10468,CAND-5468,Chris Brown,Data Analyst,Engineering, JOBSTREET ,Offer,Bandung,04-21-2024,2024/04/16,2024-04-26, 0,USD 3734, Bachelor's ,Accepted
+APP-10469,CAND-5469,Linda Smith,UI/UX Designer,Engineering,Referral,Hired,Bekasi,2024-11-26,2024/12/06,12/08/2024, 9,$2321,bachelor degree,accepted
+APP-10470,CAND-5470,Robert Martin,Business Analyst,Data,LinkedIn, HIRED ,Tangerang,24/11/2023,,,7,USD 950, Bachelor's ,accepted
+APP-10471,CAND-5471,Sarah White,QA Engineer,Operations,linkedin,Hired,Jakarta,14/05/2024,,2024-05-17,8, 1802 , Bachelor's ,Rejected
+APP-10472,CAND-5472,David Brown,DevOps Engineer,IT,linkedin, HIRED ,Bekasi,08-04-2023,01-08-2023,2023-07-30,10,$2226,Master Degree,accepted
+APP-10473,CAND-5473,Sarah Smith,Software Engineer,IT,LinkedIn,Hired,jakarta,06-09-2023,,07/17/2023,1, 3648 ,Master Degree,accepted
+APP-10474,CAND-5474,Jessica Martin,Software Engineer,Product,Glints, HIRED ,Bandng,30/09/2024,21-10-2024,2024-11-02, 0,$3206,Master Degree,
+APP-10475,CAND-5475,David Thomas,IT Support,Operations,LinkedIn,Interview,Tangerang,02-01-2025,07-02-2025,2025-02-10,10, 4212 ,Master Degree,
+APP-10476,CAND-5476,John Brown,QA Engineer,Engineering,linkedin, HIRED ,Bandung,2025-04-30,2025/04/27,05/09/2025,8, 3177 , Bachelor's ,Rejected
+APP-10477,CAND-5477,Anna Thomas,Business Analyst,Operations,Indeed,Interview,Bekasi,15/02/2023,2023/03/05,2023-03-11,0,$714,Master Degree,Pending
+APP-10478,CAND-5478,Chris Martin,Business Analyst,IT,Indeed,Interview,Tangerang,2024-08-06,19-08-2024,2024-08-30,7, 2908 ,Bachelor Degree,Accepted
+APP-10479,CAND-5479,Chris Smith,DevOps Engineer,Product, JOBSTREET ,Hired,jakarta,16/06/2024,,2024-06-19,5,$4461, Bachelor's ,accepted
+APP-10480,CAND-5480,Emily Martin,Project Manager,Operations,LinkedIn, HIRED ,Surabaya,2025-04-21,18-04-2025,, 6, 569 ,bachelor degree,accepted
+APP-10481,CAND-5481,Chris Brown,Project Manager,Operations,LinkedIn,Interview,jakarta,30/12/2023,02-01-2024,2024-01-16,0,$4357,bachelor degree,
+APP-10482,CAND-5482,Chris Smith,Data Analyst,Operations, JOBSTREET ,Rejected,Bekasi,2023-04-15,2023/04/15,2023-04-15,8,$2474,Bachelor Degree,Accepted
+APP-10483,CAND-5483,SARAH TAYLOR,Project Manager,IT,Indeed,Hired,Jakarta,2024-08-08,16-08-2024,, 6, 3122 ,,accepted
+APP-10484,CAND-5484,LINDA BROWN,QA Engineer,Data,Glints, HIRED ,Bandng,21/08/2024,18-08-2024,2024-08-16, 6,$1857,Master Degree,
+APP-10485,CAND-5485,Michael Brown,Project Manager,Operations,linkedin, HIRED ,Bandng,2024-10-13,2024/10/22,10/28/2024,7,USD 4993,,accepted
+APP-10486,CAND-5486,anna brown,Business Analyst,Product,linkedin,Hired,Bandung,18/10/2023,28-10-2023,2023-10-26, 2,USD 4071, Bachelor's ,Pending
+APP-10487,CAND-5487,SARAH WHITE,Data Analyst,Product, JOBSTREET ,Hired,Jakarta,24/08/2023,25-08-2023,, 10,$2889,bachelor degree,Accepted
+APP-10488,CAND-5488,Sarah White,IT Support,Data,Glints,Offer,Tangerang,29/12/2023,2024/01/02,,10,$4504,Master Degree,Rejected
+APP-10489,CAND-5489,Chris Thomas,Data Analyst,Engineering,Indeed,Interview, Tangerang ,2023-12-01,08-12-2023,, 7, 4530 ,,
+APP-10490,CAND-5490,robert thomas,Data Analyst,Data,Glints,Interview,Surabaya,09-05-2024,,2024-09-05,8, 2532 ,Bachelor Degree,Rejected
+APP-10491,CAND-5491,JOHN MARTIN,Project Manager,Engineering,Glints,Hired,jakarta,07/02/2025,14-02-2025,,3,USD 2020,,Accepted
+APP-10492,CAND-5492,David Anderson,Business Analyst,Operations,Referral,Applied,Surabaya,02-25-2024,,2024-03-20, 2,USD 3663, Bachelor's ,
+APP-10493,CAND-5493,Robert Smith,Project Manager,Product,Jobstreet,Hired,Jakarta,15/04/2023,,, 2,$1284,Bachelor Degree,Pending
+APP-10494,CAND-5494,Emily Johnson,Software Engineer,Product,LinkedIn,Offer,Jakarta,03-27-2023,2023/03/24,2023-04-06,0,$2433,bachelor degree,Pending
+APP-10495,CAND-5495,Jessica Martin,QA Engineer,Operations, JOBSTREET ,interview,Jakarta,07-20-2024,,,9, 2905 ,Master Degree,
+APP-10496,CAND-5496,Sarah Martin,Software Engineer,Engineering, JOBSTREET ,Rejected,jakarta,2025-03-18,13-03-2025,2025-03-27,3,$1811, Bachelor's ,accepted
+APP-10497,CAND-5497,Linda Johnson,Software Engineer,Data,Indeed,interview, Tangerang ,2024-09-26,24-09-2024,09/22/2024,9, 1748 , Bachelor's ,Pending
+APP-10498,CAND-5498,Sarah Taylor,QA Engineer,Engineering,Referral,Rejected,Bandng,09-24-2024,2024/10/10,,10,$4192, Bachelor's ,Accepted
+APP-10499,CAND-5499,David Thomas,UI/UX Designer,Data,LinkedIn,interview,Bekasi,03-07-2025,,2025-03-14,10, 1915 ,,accepted
+APP-10500,CAND-5500,Michael White,Business Analyst,Data,linkedin,Offer,jakarta,2024-07-21,,, 2, 1687 ,bachelor degree,Pending
+APP-10501,CAND-5501,Anna White,Data Analyst,Data,LinkedIn,interview,jakarta,11-25-2024,07-12-2024,, 5,USD 899, Bachelor's ,
+APP-10502,CAND-5502,Chris Johnson,DevOps Engineer,Operations,linkedin,Hired,Bandung,2023-01-21,2023/02/11,02/10/2023,0,$2917, Bachelor's ,accepted
+APP-10503,CAND-5503,Chris Thomas,QA Engineer,Operations, JOBSTREET ,Hired,Surabaya,06/04/2023,,04/17/2023,0, 1238 ,Master Degree,Pending
+APP-10504,CAND-5504,David Johnson,Data Analyst,IT,linkedin,Applied, Tangerang ,12-06-2024,,2024-12-23,5, 3589 ,,Pending
+APP-10505,CAND-5505,linda taylor,IT Support,Operations,Glints,Rejected,Surabaya,07-22-2023,06-08-2023,2023-08-13,5, 1486 ,Master Degree,Rejected
+APP-10506,CAND-5506,Robert Smith,UI/UX Designer,Data,linkedin,Offer,Bandung,01-23-2024,,2024-01-30,4,USD 2234, Bachelor's ,Rejected
+APP-10507,CAND-5507,Jessica Anderson,Business Analyst,Data,Referral, HIRED ,Bekasi,07-15-2024,2024/07/19,,8,$3335, Bachelor's ,
+APP-10508,CAND-5508,Michael White,UI/UX Designer,Data,LinkedIn,Hired,Surabaya,10/02/2023,2023/02/26,03/04/2023, 0,$1422,Bachelor Degree,Rejected
+APP-10509,CAND-5509,Sarah Brown,IT Support,IT,Jobstreet,Rejected,Surabaya,2023-06-11,2023/06/28,2023-07-01,4,$2575, Bachelor's ,Accepted
+APP-10510,CAND-5510,Jessica Smith,Project Manager,Engineering,linkedin,Offer, Tangerang ,06/08/2023,,08/19/2023,2,USD 2340,Bachelor Degree,Pending
+APP-10511,CAND-5511,Robert Brown,UI/UX Designer,Product, JOBSTREET ,Applied,jakarta,07/07/2023,,2023-07-04, 3,$4676,,Pending
+APP-10512,CAND-5512,Sarah Johnson,Software Engineer,Data,Indeed, HIRED ,Jakarta,13/10/2023,26-10-2023,, 0, 2209 ,Bachelor Degree,Pending
+APP-10513,CAND-5513,Sarah Anderson,IT Support,Product,Jobstreet,Interview,Tangerang,06-08-2024,,06/28/2024, 1, 813 ,Master Degree,Pending
+APP-10514,CAND-5514,Chris Anderson,Business Analyst,IT,Jobstreet,interview,Surabaya,2023-04-01,20-04-2023,2023-04-18,1,$3463,Bachelor Degree,Pending
+APP-10515,CAND-5515,John Martin,QA Engineer,Engineering,linkedin,interview,Bandng,2023-01-16,2023/02/02,2023-02-02,2,$3736,bachelor degree,
+APP-10516,CAND-5516,Anna Johnson,Data Analyst,Data,linkedin,Interview,Tangerang,07-30-2024,,08/24/2024, 6, 3226 ,,Pending
+APP-10517,CAND-5517,Robert Smith,Business Analyst,Engineering,linkedin,Interview, Tangerang ,15/05/2023,,,8, 2653 ,Master Degree,Rejected
+APP-10518,CAND-5518,Emily Martin,UI/UX Designer,Operations, JOBSTREET ,interview,jakarta,11-29-2024,,2024-12-13, 4,$2265,Bachelor Degree,Accepted
+APP-10519,CAND-5519,David Brown,Project Manager,Operations,linkedin,Hired,Bandng,06/04/2025,14-04-2025,2025-04-29, 8,$2026,bachelor degree,Accepted
+APP-10520,CAND-5520,David Johnson,UI/UX Designer,IT,linkedin,Offer,jakarta,2024-09-13,2024/09/24,10/05/2024, 1, 4423 ,,Rejected
+APP-10521,CAND-5521,Anna Taylor,QA Engineer,Engineering,Indeed,Interview,Jakarta,2023-01-07,,2023-01-26,6,USD 2443,,Accepted
+APP-10522,CAND-5522,David Martin,Software Engineer,Operations, JOBSTREET ,Interview,Tangerang,08-30-2023,2023/09/14,, 7, 2179 , Bachelor's ,Pending
+APP-10523,CAND-5523,ANNA THOMAS,Data Analyst,IT,Referral, HIRED ,Tangerang,02-09-2023,21-02-2023,02/27/2023,6,USD 1088,Master Degree,
+APP-10524,CAND-5524,Anna Anderson,QA Engineer,Operations,linkedin,Applied, Tangerang ,10/01/2024,2024/02/01,,8,$3964,Master Degree,Rejected
+APP-10525,CAND-5525,SARAH MARTIN,QA Engineer,Product,LinkedIn,Hired,Surabaya,12/09/2023,,,0, 2462 ,Master Degree,Rejected
+APP-10526,CAND-5526,Chris White,Project Manager,Engineering,linkedin,Applied,Jakarta,23/07/2023,31-07-2023,,6,USD 1634,,
+APP-10527,CAND-5527,David Thomas,Data Analyst,Data,Glints,Offer,Bandung,13/08/2023,21-08-2023,, 1,USD 4113,Bachelor Degree,Pending
+APP-10528,CAND-5528,Anna White,UI/UX Designer,Operations,Jobstreet,Offer,Bandung,06/04/2023,05-04-2023,04/11/2023, 6,USD 4187,,Accepted
+APP-10529,CAND-5529,David Thomas,Software Engineer,IT,linkedin,Applied,Bekasi,04-25-2023,,2023-05-24,2,USD 1611,,Pending
+APP-10530,CAND-5530,Jessica Smith,Project Manager,IT,Glints,Interview,Surabaya,03-15-2025,2025/04/05,04/20/2025, 1,$2408, Bachelor's ,Rejected
+APP-10531,CAND-5531,Emily Anderson,IT Support,IT,Referral,interview,Bandng,2024-10-03,2024/10/05,2024-10-11, 3,USD 4748, Bachelor's ,accepted
+APP-10532,CAND-5532,Emily Thomas,Software Engineer,Data,linkedin,Applied,Bandung,11-13-2024,,, 5,$4930, Bachelor's ,Accepted
+APP-10533,CAND-5533,Chris White,QA Engineer,IT,Indeed,Interview,Bandng,2024-04-28,,,5,USD 2159,bachelor degree,Rejected
+APP-10534,CAND-5534,Michael White,Business Analyst,Engineering,LinkedIn,Applied,jakarta,01/03/2025,2025/03/14,2025-03-26,9,$1804,Master Degree,
+APP-10535,CAND-5535,Sarah Smith,Data Analyst,Operations,Indeed,Applied, Tangerang ,12-01-2023,22-12-2023,01/01/2024,3, 1511 , Bachelor's ,accepted
+APP-10536,CAND-5536,Chris Smith,Software Engineer,Product,Referral,Hired,jakarta,2023-09-23,11-10-2023,10/25/2023, 4, 990 ,,accepted
+APP-10537,CAND-5537,Michael Martin,QA Engineer,IT,Indeed,interview,Surabaya,2024-08-24,18-09-2024,09/21/2024,1, 1631 ,,Rejected
+APP-10538,CAND-5538,Anna Smith,Data Analyst,Data,LinkedIn,Offer,Bekasi,11/10/2023,2023/10/10,10/20/2023,10,USD 1951,Master Degree,
+APP-10539,CAND-5539,Anna Anderson,IT Support,IT,linkedin,Offer,Bandng,11-20-2024,,,0, 4384 ,Bachelor Degree,Pending
+APP-10540,CAND-5540,David Brown,Software Engineer,Operations,Jobstreet,Hired,Tangerang,2024-07-04,15-07-2024,2024-07-13, 9,$758,,Rejected
+APP-10541,CAND-5541,Linda White,Software Engineer,Product,linkedin,Hired,Jakarta,2023-11-02,2023/11/24,2023-11-26,10, 1567 ,bachelor degree,
+APP-10542,CAND-5542,John Smith,IT Support,Operations, JOBSTREET ,Rejected,Tangerang,23/11/2023,19-11-2023,,8,USD 3208,Master Degree,Pending
+APP-10543,CAND-5543,Linda Anderson,Data Analyst,Operations,linkedin,interview,Tangerang,2023-01-26,,02/20/2023,9,USD 3317, Bachelor's ,accepted
+APP-10544,CAND-5544,DAVID WHITE,Business Analyst,Data,LinkedIn,Offer,Bekasi,2023-01-31,,02/18/2023,9,$4305,Bachelor Degree,Accepted
+APP-10545,CAND-5545,JESSICA BROWN,Business Analyst,Operations,Glints,Interview, Tangerang ,2023-11-17,12-11-2023,11/11/2023,3,USD 1155,Bachelor Degree,accepted
+APP-10546,CAND-5546,Jessica Smith,UI/UX Designer,Product,Referral,Hired,Bandng,11-10-2024,02-12-2024,, 9, 2136 ,,Rejected
+APP-10547,CAND-5547,Robert Anderson,Business Analyst,Engineering,LinkedIn,Interview,Tangerang,11-28-2023,,2023-12-25, 9, 2717 ,,
+APP-10548,CAND-5548,Sarah Johnson,Project Manager,IT,Referral, HIRED ,Bekasi,16/05/2023,2023/05/12,05/21/2023,3, 2688 ,,Pending
+APP-10549,CAND-5549,Anna Taylor,Project Manager,Operations,linkedin,Applied,Jakarta,07-25-2024,,08/23/2024, 4,$2394,Bachelor Degree,Rejected
+APP-10550,CAND-5550,MICHAEL WHITE,Data Analyst,Engineering,Jobstreet,Offer,Bekasi,02/04/2025,,,5,USD 2844,,Pending
+APP-10551,CAND-5551,Robert Taylor,Business Analyst,Product,Indeed,Rejected,Bandng,04-26-2024,07-05-2024,05/16/2024, 10, 3920 ,Bachelor Degree,accepted
+APP-10552,CAND-5552,Linda Taylor,Business Analyst,Engineering,Indeed,Applied,Bekasi,13/08/2024,,2024-09-06,10,USD 1894,Master Degree,accepted
+APP-10553,CAND-5553,Linda Martin,DevOps Engineer,Operations,Indeed,Interview,Bandung,06-16-2023,,06/29/2023,4, 2230 ,Master Degree,Accepted
+APP-10554,CAND-5554,CHRIS SMITH,DevOps Engineer,IT,LinkedIn,Interview,Surabaya,01/12/2023,,12/10/2023,8,USD 2250,,
+APP-10555,CAND-5555,Emily Smith,Business Analyst,Data, JOBSTREET ,Hired,Bandng,26/02/2023,2023/02/26,02/23/2023, 8, 2109 ,Master Degree,Rejected
+APP-10556,CAND-5556,Emily Smith,Project Manager,Operations,Indeed,Rejected,jakarta,2025-01-25,,,9,$1915,Master Degree,Pending
+APP-10557,CAND-5557,Emily White,Data Analyst,Data,LinkedIn, HIRED ,Bandung,05-24-2024,30-05-2024,05/30/2024,9, 1104 ,Master Degree,Rejected
+APP-10558,CAND-5558,Jessica Smith,Software Engineer,Product, JOBSTREET ,Rejected,jakarta,14/04/2024,2024/04/14,2024-04-23, 7,$4201, Bachelor's ,accepted
+APP-10559,CAND-5559,JOHN TAYLOR,IT Support,Data,Indeed,Offer,Surabaya,03/08/2023,21-08-2023,09/05/2023,3,$3511,bachelor degree,Pending
+APP-10560,CAND-5560,Anna Smith,DevOps Engineer,IT, JOBSTREET , HIRED , Tangerang ,2024-08-16,27-08-2024,2024-08-31,5,USD 2493,,Rejected
+APP-10561,CAND-5561,John Thomas,Data Analyst,Operations, JOBSTREET ,Hired,Surabaya,2023-08-17,06-09-2023,2023-09-03,1,USD 3694, Bachelor's ,Accepted
+APP-10562,CAND-5562,Anna Thomas,Data Analyst,Product,Jobstreet,Rejected,Bandng,2023-09-23,11-10-2023,,7, 573 ,bachelor degree,accepted
+APP-10563,CAND-5563,Jessica Brown,IT Support,Product,Indeed,Interview,Bekasi,2024-07-19,22-07-2024,2024-07-28, 1,$2977,bachelor degree,
+APP-10564,CAND-5564,Anna Smith,Data Analyst,IT,Jobstreet,Offer,Bekasi,09-17-2023,2023/09/25,2023-09-29, 1, 4599 ,Bachelor Degree,
+APP-10565,CAND-5565,Linda White,Data Analyst,Product,Jobstreet,interview,Bandng,2024-12-14,26-12-2024,, 4, 2335 ,,Pending
+APP-10566,CAND-5566,Emily White,Project Manager,Product,Referral,Hired,Surabaya,2024-07-16,27-07-2024,08/05/2024,10, 4542 ,Bachelor Degree,accepted
+APP-10567,CAND-5567,Emily Thomas,IT Support,Operations,Indeed,Offer,Jakarta,03-31-2025,18-04-2025,04/30/2025,10,USD 4227,Bachelor Degree,Accepted
+APP-10568,CAND-5568,Michael Smith,UI/UX Designer,Product,Jobstreet, HIRED ,Tangerang,2024-08-22,2024/08/30,09/09/2024,1,$4904,Master Degree,
+APP-10569,CAND-5569,Emily Taylor,Business Analyst,IT,LinkedIn,interview,Surabaya,06-25-2023,,07/10/2023, 2,$4190,Bachelor Degree,Accepted
+APP-10570,CAND-5570,Chris Johnson,Data Analyst,Operations,Referral,Offer,Jakarta,06-09-2023,2023/06/15,06/26/2023, 5,USD 2234,Master Degree,
+APP-10571,CAND-5571,Anna Smith,UI/UX Designer,IT,linkedin,Interview,Jakarta,03-27-2023,,,2,USD 4349,,Rejected
+APP-10572,CAND-5572,David Martin,UI/UX Designer,Data,Glints,Rejected,Bekasi,08-05-2023,,2023-08-29, 5,$2299,Bachelor Degree,
+APP-10573,CAND-5573,Michael Smith,Project Manager,Product, JOBSTREET ,Applied, Tangerang ,12/01/2024,,2024-01-23,0,USD 895,Bachelor Degree,Rejected
+APP-10574,CAND-5574,michael anderson,IT Support,Engineering,Glints,Applied,Bandng,31/05/2024,2024/06/02,06/11/2024,10,USD 4106,Master Degree,
+APP-10575,CAND-5575,John Brown,QA Engineer,Operations,Jobstreet,Offer,Bandng,12/02/2023,2023/02/24,, 0,$2210,bachelor degree,Rejected
+APP-10576,CAND-5576,Emily Anderson,Software Engineer,Data, JOBSTREET ,interview, Tangerang ,2025-03-27,,04/03/2025,4, 3479 , Bachelor's ,accepted
+APP-10577,CAND-5577,Sarah Anderson,Project Manager,Engineering,linkedin,interview,Bekasi,2023-09-15,,,2, 4718 , Bachelor's ,Accepted
+APP-10578,CAND-5578,sarah brown,Data Analyst,Product,Jobstreet,Applied,Bekasi,2023-12-25,,01/04/2024,6, 2548 , Bachelor's ,
+APP-10579,CAND-5579,Sarah Brown,Business Analyst,Product,linkedin,Interview,Surabaya,2025-02-26,,03/17/2025,3, 4248 ,Bachelor Degree,
+APP-10580,CAND-5580,Robert Brown,DevOps Engineer,Operations,Jobstreet,interview,Jakarta,2024-01-25,2024/01/29,, 3,$2074,Master Degree,
+APP-10581,CAND-5581,Sarah Thomas,DevOps Engineer,Data, JOBSTREET ,Hired,Bekasi,03-15-2024,10-03-2024,2024-03-09,2, 746 , Bachelor's ,accepted
+APP-10582,CAND-5582,Linda Martin,Software Engineer,Product,Referral,Applied,Surabaya,08-05-2024,,, 9,$4986,Bachelor Degree,accepted
+APP-10583,CAND-5583,CHRIS TAYLOR,Data Analyst,Operations,Referral,interview,jakarta,06-11-2024,2024/06/12,06/27/2024,6,USD 3262,Master Degree,accepted
+APP-10584,CAND-5584,Anna Johnson,Software Engineer,Product,linkedin,Hired,Bandng,2023-05-25,28-05-2023,06/05/2023,5,USD 2379, Bachelor's ,Rejected
+APP-10585,CAND-5585,John White,DevOps Engineer,Data,Indeed,Offer,jakarta,10/04/2024,,04/10/2024, 8, 2703 ,,Rejected
+APP-10586,CAND-5586,michael martin,Software Engineer,Engineering,linkedin,Rejected,Surabaya,2024-01-08,04-01-2024,01/01/2024,1,$501,,accepted
+APP-10587,CAND-5587,John Anderson,Business Analyst,Operations,Referral,interview,Bandng,05/07/2024,,,6,$976,bachelor degree,Accepted
+APP-10588,CAND-5588,Linda Thomas,UI/UX Designer,Data, JOBSTREET ,Applied,Bandng,30/09/2024,,10/27/2024,9, 553 , Bachelor's ,Pending
+APP-10589,CAND-5589,Linda Smith,DevOps Engineer,Data,Glints,interview,Bekasi,10/04/2023,2023/04/24,, 0,$3622,Bachelor Degree,Rejected
+APP-10590,CAND-5590,ANNA TAYLOR,IT Support,Product,Glints,interview,Surabaya,30/01/2024,31-01-2024,, 1, 3682 ,Bachelor Degree,Accepted
+APP-10591,CAND-5591,John Martin,Project Manager,Operations,Glints,interview, Tangerang ,2024-10-03,18-10-2024,10/18/2024,0, 2344 ,,
+APP-10592,CAND-5592,Emily Taylor,Software Engineer,IT, JOBSTREET , HIRED ,Bekasi,2024-02-25,,2024-02-28,5, 4392 ,,Rejected
+APP-10593,CAND-5593,Michael Thomas,Software Engineer,Engineering, JOBSTREET ,Offer,Jakarta,11-01-2023,30-10-2023,2023-10-27,8,USD 2257,Bachelor Degree,
+APP-10594,CAND-5594,DAVID JOHNSON,QA Engineer,IT,LinkedIn,Interview,Tangerang,12-10-2024,2024/12/15,12/12/2024, 4,USD 2956,,Accepted
+APP-10595,CAND-5595,David Johnson,Business Analyst,Data,Glints,Hired,Bandung,04-17-2024,,, 0, 2337 ,bachelor degree,Rejected
+APP-10596,CAND-5596,David White,Software Engineer,Data,Indeed, HIRED ,Bekasi,2023-03-23,,2023-03-27,3,$4167,Master Degree,Rejected
+APP-10597,CAND-5597,chris smith,QA Engineer,IT,Glints,Offer,Surabaya,2024-05-07,07-05-2024,05/20/2024,1, 4794 ,,Rejected
+APP-10598,CAND-5598,DAVID JOHNSON,IT Support,Engineering,Referral,Offer,Bandng,12-17-2023,2023/12/12,2023-12-26, 7,USD 1758, Bachelor's ,
+APP-10599,CAND-5599,Robert Johnson,QA Engineer,Operations,LinkedIn,Rejected,Tangerang,2025-02-21,2025/02/17,,10,$1709,Bachelor Degree,Pending
+APP-10600,CAND-5600,Linda Thomas,Business Analyst,Data,Indeed,Applied,Jakarta,2023-08-18,,09/10/2023, 2,USD 1867,Master Degree,Rejected
+APP-10601,CAND-5601,David Smith,Project Manager,Data, JOBSTREET ,Applied, Tangerang ,07-03-2023,2023/07/19,07/16/2023,10,$4708,bachelor degree,
+APP-10602,CAND-5602,sarah brown,Software Engineer,IT,Indeed,Offer,Surabaya,01-20-2024,,02/16/2024,7,$3023,Master Degree,Rejected
+APP-10603,CAND-5603,Michael Johnson,Project Manager,IT, JOBSTREET ,Interview,Bandung,01-15-2024,19-01-2024,,7, 927 , Bachelor's ,Rejected
+APP-10604,CAND-5604,SARAH THOMAS,Software Engineer,Product, JOBSTREET ,Interview,Bandung,09-19-2023,2023/09/17,09/26/2023, 9, 4223 ,Master Degree,Pending
+APP-10605,CAND-5605,Michael Thomas,IT Support,Engineering,Glints,Interview,Bandng,2024-01-04,18-01-2024,01/17/2024,5,$4983,Bachelor Degree,Accepted
+APP-10606,CAND-5606,Anna Johnson,UI/UX Designer,Data,Glints, HIRED ,Surabaya,16/10/2024,2024/11/10,2024-11-14, 3,USD 2354,Master Degree,Rejected
+APP-10607,CAND-5607,John Thomas,QA Engineer,Data,Jobstreet, HIRED ,Bandng,16/07/2023,,,7,USD 1873,Bachelor Degree,Pending
+APP-10608,CAND-5608,Jessica Martin,QA Engineer,Engineering,Jobstreet,Hired,Jakarta,20/12/2024,,2024-12-29,10, 3584 , Bachelor's ,Accepted
+APP-10609,CAND-5609,Sarah White,IT Support,Product, JOBSTREET ,Rejected,Bekasi,26/11/2024,,, 6,USD 1960,Bachelor Degree,Rejected
+APP-10610,CAND-5610,Emily Johnson,DevOps Engineer,Data,linkedin,Offer,Bandung,05-03-2023,2023/05/01,2023-05-03,4, 4752 ,Master Degree,Pending
+APP-10611,CAND-5611,ROBERT THOMAS,QA Engineer,Product, JOBSTREET ,Applied,Surabaya,01-18-2023,09-02-2023,02/20/2023, 6,$3492,bachelor degree,Accepted
+APP-10612,CAND-5612,linda thomas,Data Analyst,Operations,Indeed,Applied,Bekasi,04-18-2023,,,6, 2219 ,Bachelor Degree,Rejected
+APP-10613,CAND-5613,SARAH TAYLOR,UI/UX Designer,Data,linkedin, HIRED ,Bandng,06-27-2023,29-06-2023,07/08/2023,5,USD 4605,bachelor degree,Accepted
+APP-10614,CAND-5614,Emily Brown,Project Manager,Product, JOBSTREET ,Offer,Bekasi,2024-10-04,,10/26/2024,9,USD 3186,bachelor degree,accepted
+APP-10615,CAND-5615,David White,DevOps Engineer,Engineering,Indeed,Hired, Tangerang ,29/01/2024,07-02-2024,2024-02-22, 4,USD 3203, Bachelor's ,Rejected
+APP-10616,CAND-5616,Michael Smith,QA Engineer,Data,Indeed,interview,Bandung,10-19-2024,12-11-2024,11/16/2024, 7,USD 3221,,Pending
+APP-10617,CAND-5617,Sarah Smith,Project Manager,Data,LinkedIn,Hired,Bandung,2023-02-10,16-02-2023,02/16/2023, 6, 4225 ,Bachelor Degree,Pending
+APP-10618,CAND-5618,SARAH TAYLOR,Business Analyst,Data,Indeed,Rejected,Bandng,11-14-2024,2024/12/04,2024-12-07,6,USD 3356,Bachelor Degree,
+APP-10619,CAND-5619,Emily Thomas,UI/UX Designer,Product,Jobstreet,Rejected,Bandng,2025-03-06,2025/03/01,2025-03-06,7,$3667,bachelor degree,Pending
+APP-10620,CAND-5620,Emily Johnson,Project Manager,Engineering,Referral,Applied,Bandng,01/05/2024,,2024-05-05,8,$2184,bachelor degree,accepted
+APP-10621,CAND-5621,Chris Martin,IT Support,Operations,Referral,interview,Bandng,2024-04-14,23-04-2024,2024-04-25,7, 3270 , Bachelor's ,Accepted
+APP-10622,CAND-5622,Chris White,UI/UX Designer,IT,LinkedIn,Applied,Tangerang,23/04/2023,,2023-04-27,2,$2638,,
+APP-10623,CAND-5623,Chris Johnson,UI/UX Designer,Engineering,Jobstreet,Offer, Tangerang ,09-05-2023,2023/09/17,09/25/2023,5, 3122 , Bachelor's ,Pending
+APP-10624,CAND-5624,EMILY SMITH,IT Support,IT,Glints,interview,Bekasi,02/08/2024,2024/08/10,2024-08-16, 7,USD 4671, Bachelor's ,Pending
+APP-10625,CAND-5625,Robert Anderson,IT Support,IT,LinkedIn, HIRED ,Surabaya,2025-01-29,,2025-02-14,6,$4713,Master Degree,accepted
+APP-10626,CAND-5626,John Thomas,UI/UX Designer,Engineering,Glints,Rejected,Jakarta,01-17-2023,,2023-01-26, 6,$1885,Master Degree,Pending
+APP-10627,CAND-5627,Linda Anderson,QA Engineer,IT,Jobstreet,Interview,Surabaya,11/01/2024,31-01-2024,, 5,USD 4163,Master Degree,Rejected
+APP-10628,CAND-5628,Michael Thomas,IT Support,Operations,linkedin,Rejected, Tangerang ,20/10/2024,,11/03/2024,9, 2636 ,bachelor degree,
+APP-10629,CAND-5629,LINDA SMITH,IT Support,Data,LinkedIn,Applied,Bekasi,08-09-2023,2023/08/16,, 4,$909,Master Degree,Pending
+APP-10630,CAND-5630,JESSICA ANDERSON,IT Support,Engineering,Indeed,Hired,Tangerang,2024-06-30,19-07-2024,,10,USD 703,,Pending
+APP-10631,CAND-5631,EMILY WHITE,UI/UX Designer,IT,Referral,Interview,jakarta,03-28-2024,2024/04/08,2024-04-14,8, 2408 ,Bachelor Degree,accepted
+APP-10632,CAND-5632,John Martin,DevOps Engineer,IT,LinkedIn,Interview, Tangerang ,2025-01-26,,02/02/2025,8,USD 4126, Bachelor's ,Rejected
+APP-10633,CAND-5633,Linda Smith,Business Analyst,Data, JOBSTREET ,Interview,Bandng,11-01-2023,2023/11/16,11/24/2023,7,USD 4996,,accepted
+APP-10634,CAND-5634,Anna Anderson,DevOps Engineer,Data,LinkedIn,Offer,Surabaya,2024-11-15,,11/21/2024,1,USD 2762,,Pending
+APP-10635,CAND-5635,Jessica Martin,Project Manager,IT,linkedin,Offer, Tangerang ,01-02-2025,2024/12/29,, 10,$2675,Bachelor Degree,Accepted
+APP-10636,CAND-5636,David Taylor,Software Engineer,Data,Indeed,Applied,Bandng,2024-08-25,04-09-2024,09/15/2024,5, 576 ,Master Degree,Pending
+APP-10637,CAND-5637,David Anderson,IT Support,Operations,Glints,Rejected,Bekasi,08/10/2024,2024/10/05,2024-10-15,5,$4981, Bachelor's ,
+APP-10638,CAND-5638,sarah martin,UI/UX Designer,Engineering,linkedin,Applied,Bekasi,2023-02-19,17-02-2023,,9,USD 2415,bachelor degree,
+APP-10639,CAND-5639,John Smith,Data Analyst,Product,Glints,interview, Tangerang ,2023-02-11,10-02-2023,2023-02-14,10,USD 4253, Bachelor's ,Accepted
+APP-10640,CAND-5640,Robert White,Project Manager,Operations,Jobstreet,Interview,Bekasi,2024-06-01,2024/06/02,2024-06-07,4, 2816 ,Master Degree,Accepted
+APP-10641,CAND-5641,Michael Anderson,Project Manager,Operations,Indeed,Interview,Jakarta,2025-02-05,01-02-2025,2025-02-01,4, 2384 ,bachelor degree,Pending
+APP-10642,CAND-5642,Linda Martin,UI/UX Designer,Operations,Indeed, HIRED ,Bandng,14/06/2024,2024/06/26,, 3,USD 2978,bachelor degree,Pending
+APP-10643,CAND-5643,Jessica Johnson,DevOps Engineer,IT,Glints,Interview, Tangerang ,2024-03-06,10-03-2024,03/10/2024, 9, 1881 , Bachelor's ,accepted
+APP-10644,CAND-5644,Emily White,Project Manager,Operations,Glints,Interview,Jakarta,01-04-2023,,01/28/2023,7,$4335, Bachelor's ,accepted
+APP-10645,CAND-5645,Jessica Martin,IT Support,Data,Referral, HIRED ,jakarta,2024-05-03,12-05-2024,, 5,USD 1362, Bachelor's ,
+APP-10646,CAND-5646,David Anderson,Project Manager,Data,Glints,Hired,Tangerang,2025-01-23,2025/02/13,2025-02-19,0,$677, Bachelor's ,
+APP-10647,CAND-5647,Emily Martin,Project Manager,Product,LinkedIn,Offer, Tangerang ,2025-04-04,2025/04/22,05/06/2025,10,$2983,,
+APP-10648,CAND-5648,JOHN SMITH,Project Manager,Engineering,Referral,Offer, Tangerang ,2023-03-29,2023/03/30,03/29/2023,5,$2094,Bachelor Degree,accepted
+APP-10649,CAND-5649,Linda White,Business Analyst,Operations,linkedin,Interview,Bandung,03-24-2024,29-03-2024,2024-04-02,4, 4407 ,,Rejected
+APP-10650,CAND-5650,Robert Anderson,IT Support,Product, JOBSTREET ,Rejected,Jakarta,2025-03-06,2025/03/30,,8, 2917 ,,Pending
+APP-10651,CAND-5651,Jessica Martin,Data Analyst,Product,Referral, HIRED ,Bekasi,05-08-2024,23-05-2024,,6,USD 4201,bachelor degree,
+APP-10652,CAND-5652,Sarah Johnson,DevOps Engineer,Data, JOBSTREET ,Rejected,Tangerang,24/06/2023,2023/07/04,,8, 3801 ,Bachelor Degree,accepted
+APP-10653,CAND-5653,Michael Taylor,IT Support,Product,Referral,Rejected,Bandng,15/01/2024,29-01-2024,2024-01-29,5, 713 ,,Rejected
+APP-10654,CAND-5654,Emily Thomas,Business Analyst,Operations,Referral,Interview, Tangerang ,06-24-2024,,06/29/2024, 6,$3177,Bachelor Degree,
+APP-10655,CAND-5655,Emily Johnson,IT Support,Operations,Jobstreet,Offer,Jakarta,16/01/2023,,2023-01-26,0, 628 ,bachelor degree,Rejected
+APP-10656,CAND-5656,Michael Brown,Project Manager,IT,LinkedIn, HIRED ,jakarta,14/02/2024,2024/03/10,, 9,$1337,Bachelor Degree,Accepted
+APP-10657,CAND-5657,Chris Anderson,Data Analyst,Product, JOBSTREET ,Interview, Tangerang ,28/02/2025,25-03-2025,03/25/2025,8,$3846,Master Degree,Rejected
+APP-10658,CAND-5658,Robert Thomas,Business Analyst,IT,linkedin,Hired, Tangerang ,19/10/2024,10-11-2024,11/12/2024,5, 1526 ,Master Degree,accepted
+APP-10659,CAND-5659,ANNA THOMAS,IT Support,Product, JOBSTREET ,Rejected,Tangerang,2024-07-27,,08/14/2024,9, 3726 ,Master Degree,Accepted
+APP-10660,CAND-5660,Sarah Thomas,UI/UX Designer,Operations, JOBSTREET , HIRED ,Bekasi,03-26-2024,,, 7,USD 3567,Master Degree,Pending
+APP-10661,CAND-5661,John Johnson,Business Analyst,IT,Referral,Rejected,Surabaya,02-25-2023,,2023-03-08,7,USD 4817, Bachelor's ,Pending
+APP-10662,CAND-5662,Anna Brown,IT Support,Engineering,Indeed, HIRED ,Bandng,14/12/2024,,,10,USD 2566,bachelor degree,Pending
+APP-10663,CAND-5663,Emily Thomas,DevOps Engineer,Product,Jobstreet,Applied,Bekasi,12-03-2024,,12/17/2024,5,$1395,,Pending
+APP-10664,CAND-5664,JESSICA BROWN,DevOps Engineer,Operations, JOBSTREET ,Offer,Tangerang,2024-07-01,30-06-2024,07/05/2024, 6,USD 2390,,Rejected
+APP-10665,CAND-5665,Sarah Anderson,Data Analyst,Operations,Indeed,interview,Tangerang,03/05/2023,2023/05/05,2023-05-02, 2,USD 3458,Master Degree,
+APP-10666,CAND-5666,David Thomas,Business Analyst,IT,Glints, HIRED ,Bandng,03-02-2025,18-03-2025,2025-03-15,7,USD 2005,bachelor degree,Accepted
+APP-10667,CAND-5667,JOHN JOHNSON,Software Engineer,Engineering,linkedin,Interview, Tangerang ,09/12/2023,,12/16/2023, 9,USD 2446, Bachelor's ,Accepted
+APP-10668,CAND-5668,Chris Smith,Project Manager,Operations,Referral,Hired,jakarta,2025-03-12,01-04-2025,,0, 4909 ,,Rejected
+APP-10669,CAND-5669,Emily Brown,Software Engineer,Data,Referral,interview, Tangerang ,03/09/2024,2024/09/28,10/01/2024, 7,USD 2070,Master Degree,Pending
+APP-10670,CAND-5670,David Thomas,Data Analyst,IT,LinkedIn, HIRED , Tangerang ,2023-07-29,2023/07/25,,3, 1120 ,Master Degree,Pending
+APP-10671,CAND-5671,Michael Thomas,Business Analyst,IT,Referral,interview,jakarta,2024-04-05,2024/04/06,, 6,USD 2799,Bachelor Degree,accepted
+APP-10672,CAND-5672,Linda Martin,Project Manager,Product,Indeed,Interview,Bekasi,2024-03-17,16-03-2024,03/27/2024,8, 3727 ,,Accepted
+APP-10673,CAND-5673,John Taylor,IT Support,Engineering,Indeed,interview,Bekasi,02-12-2024,2024/02/13,02/24/2024,5,USD 1762, Bachelor's ,Accepted
+APP-10674,CAND-5674,Emily Smith,DevOps Engineer,Product,Jobstreet,Interview,Bandng,02-01-2023,02-02-2023,02/07/2023,10, 626 ,,
+APP-10675,CAND-5675,Robert White,DevOps Engineer,Product,Jobstreet, HIRED ,Bandng,18/03/2024,28-03-2024,, 2,$2330,Bachelor Degree,accepted
+APP-10676,CAND-5676,JOHN JOHNSON,IT Support,Product,Indeed,Offer,Bandng,10-13-2024,06-11-2024,2024-11-10,10,$1035,Master Degree,
+APP-10677,CAND-5677,MICHAEL ANDERSON,Software Engineer,Operations,Indeed,Rejected,Bandng,24/09/2023,13-10-2023,,2,USD 2634,,Pending
+APP-10678,CAND-5678,Chris Johnson,Business Analyst,Operations,Indeed,Rejected,Tangerang,12-05-2024,,,1,USD 1194,Master Degree,Rejected
+APP-10679,CAND-5679,JESSICA WHITE,UI/UX Designer,Product,Glints,Applied,Jakarta,02-19-2025,18-02-2025,02/23/2025,3, 1803 ,,Rejected
+APP-10680,CAND-5680,Chris Brown,QA Engineer,Operations,Jobstreet,Applied,Tangerang,2025-03-20,13-04-2025,,4,$1866, Bachelor's ,Accepted
+APP-10681,CAND-5681,jessica smith,DevOps Engineer,Engineering,linkedin,interview,jakarta,2023-03-11,2023/03/11,2023-03-21, 10,$726, Bachelor's ,Pending
+APP-10682,CAND-5682,Robert Smith,DevOps Engineer,IT,Referral,Rejected, Tangerang ,2024-06-24,2024/07/14,07/24/2024,10, 4996 ,Bachelor Degree,accepted
+APP-10683,CAND-5683,chris taylor,Software Engineer,Operations,LinkedIn,Interview,Surabaya,26/12/2024,2024/12/26,,4,$1226,,Pending
+APP-10684,CAND-5684,David Johnson,QA Engineer,Product,Referral,Applied,Jakarta,02/03/2023,,,0, 1520 ,,Rejected
+APP-10685,CAND-5685,Robert Thomas,UI/UX Designer,Product,Indeed,Rejected,Jakarta,12-29-2023,10-01-2024,2024-01-07,10, 4300 , Bachelor's ,accepted
+APP-10686,CAND-5686,emily anderson,Business Analyst,IT,linkedin,Rejected,Bandng,2024-11-03,,,6,USD 646,,Pending
+APP-10687,CAND-5687,chris johnson,IT Support,Data,Referral,Interview,Tangerang,2023-12-08,,12/19/2023,8, 589 ,,Rejected
+APP-10688,CAND-5688,Michael Johnson,Business Analyst,Data, JOBSTREET ,Rejected,Bekasi,17/09/2023,,10/01/2023, 10,USD 3629,bachelor degree,Pending
+APP-10689,CAND-5689,JESSICA WHITE,UI/UX Designer,Operations, JOBSTREET ,Applied,Bekasi,2023-07-07,,07/27/2023,10, 709 ,Master Degree,Accepted
+APP-10690,CAND-5690,Linda Johnson,DevOps Engineer,Engineering,Jobstreet,Offer,Surabaya,12-30-2023,13-01-2024,2024-01-19, 0,USD 2863,Bachelor Degree,accepted
+APP-10691,CAND-5691,Jessica Thomas,IT Support,IT,Referral, HIRED ,Bandung,01-12-2024,2024/01/11,01/25/2024,1, 2597 ,Bachelor Degree,Rejected
+APP-10692,CAND-5692,Michael Johnson,Data Analyst,IT,Jobstreet,Interview,Bekasi,12/06/2023,2023/06/11,,3,$3829,Master Degree,
+APP-10693,CAND-5693,Sarah Taylor,Software Engineer,Operations, JOBSTREET ,Interview, Tangerang ,24/08/2023,,09/04/2023,6, 1530 , Bachelor's ,Rejected
+APP-10694,CAND-5694,Robert Brown,IT Support,Engineering, JOBSTREET ,Hired, Tangerang ,10-05-2023,,11/04/2023, 1,USD 4415,,Rejected
+APP-10695,CAND-5695,Emily White,UI/UX Designer,Data, JOBSTREET , HIRED ,Bandung,03-07-2024,16-03-2024,03/15/2024,9,$2826,Master Degree,Pending
+APP-10696,CAND-5696,John Smith,Business Analyst,Data,LinkedIn, HIRED ,Bekasi,14/03/2024,2024/03/09,,6, 1442 ,bachelor degree,accepted
+APP-10697,CAND-5697,linda brown,Data Analyst,Product,Indeed, HIRED ,jakarta,19/12/2024,,2025-01-21,3, 922 ,Bachelor Degree,Accepted
+APP-10698,CAND-5698,Sarah Martin,UI/UX Designer,Engineering,linkedin,Hired,Bekasi,08/01/2025,,, 6,$1283,Master Degree,Rejected
+APP-10699,CAND-5699,EMILY ANDERSON,Business Analyst,Product,linkedin,interview,Jakarta,08-12-2023,31-08-2023,2023-08-28,10,USD 4019, Bachelor's ,Pending
+APP-10700,CAND-5700,Sarah Smith,UI/UX Designer,IT,Indeed,Applied,Tangerang,06/02/2025,2025/02/11,, 9,USD 2802, Bachelor's ,accepted
+APP-10701,CAND-5701,Anna Smith,IT Support,Operations,Jobstreet,Rejected, Tangerang ,14/06/2023,,2023-06-23,2,$4717,,Pending
+APP-10702,CAND-5702,michael martin,DevOps Engineer,Data,linkedin,Applied,jakarta,22/01/2024,2024/02/09,02/09/2024,8, 937 ,Master Degree,
+APP-10703,CAND-5703,Chris Smith,Data Analyst,Engineering,Referral,Hired,Jakarta,02-26-2025,,,1,USD 1039,Bachelor Degree,Rejected
+APP-10704,CAND-5704,chris smith,Data Analyst,IT, JOBSTREET ,Interview,Bekasi,04-24-2024,2024/05/14,05/23/2024, 10,$2488,bachelor degree,Accepted
+APP-10705,CAND-5705,MICHAEL TAYLOR,QA Engineer,Product,LinkedIn,interview,Bandung,2024-12-30,16-01-2025,,0,USD 3842, Bachelor's ,Rejected
+APP-10706,CAND-5706,Emily White,IT Support,Engineering, JOBSTREET ,interview,Surabaya,19/10/2024,13-11-2024,11/28/2024,9,$4091,bachelor degree,Accepted
+APP-10707,CAND-5707,robert taylor,Business Analyst,Product,linkedin,Hired,Bandung,2023-10-19,2023/10/17,10/23/2023,0,USD 1059,Master Degree,Pending
+APP-10708,CAND-5708,CHRIS THOMAS,Data Analyst,Operations,LinkedIn,Interview,jakarta,01-24-2023,03-02-2023,02/18/2023,3,USD 1127,bachelor degree,accepted
+APP-10709,CAND-5709,Anna Martin,Project Manager,Engineering,Referral,Interview,Bekasi,08-18-2024,2024/08/14,,5,$3133,,accepted
+APP-10710,CAND-5710,Jessica White,DevOps Engineer,Operations,Glints,Interview,Jakarta,13/04/2024,2024/04/23,04/27/2024,4,$4206,,Rejected
+APP-10711,CAND-5711,Sarah Taylor,Software Engineer,Operations,LinkedIn,Interview,Tangerang,2024-02-14,2024/02/22,,1,$3717,bachelor degree,Accepted
+APP-10712,CAND-5712,John Thomas,QA Engineer,Operations,LinkedIn,Offer,Bandung,24/08/2024,09-09-2024,09/09/2024,2,USD 3548,Bachelor Degree,
+APP-10713,CAND-5713,David Anderson,UI/UX Designer,Product,linkedin,Offer,Bandung,02-21-2023,12-03-2023,, 2, 1610 ,bachelor degree,
+APP-10714,CAND-5714,David Taylor,Business Analyst,IT, JOBSTREET ,Hired,Bandng,05-23-2023,,06/21/2023,0, 2496 ,Bachelor Degree,
+APP-10715,CAND-5715,John Brown,UI/UX Designer,Data,Indeed,Offer,Bandng,01-14-2024,23-01-2024,01/22/2024,1,$2589,Bachelor Degree,Pending
+APP-10716,CAND-5716,Anna Johnson,Software Engineer,Operations,Indeed,Rejected,Bandung,28/12/2024,,, 9,$1324,,Accepted
+APP-10717,CAND-5717,Anna White,UI/UX Designer,Data,linkedin,interview,Bandng,01-18-2023,2023/01/25,,3, 2802 ,Bachelor Degree,
+APP-10718,CAND-5718,Chris Thomas,UI/UX Designer,Data,Referral,Applied, Tangerang ,14/01/2023,2023/01/27,,4,$845,bachelor degree,Pending
+APP-10719,CAND-5719,emily anderson,Software Engineer,IT,Referral,Interview,Bandng,11-21-2024,2024/11/23,11/28/2024,8,USD 1195,Bachelor Degree,Accepted
+APP-10720,CAND-5720,Sarah Taylor,DevOps Engineer,Operations,Glints,Applied,Bandng,26/04/2023,2023/05/14,, 2, 3262 ,bachelor degree,accepted
+APP-10721,CAND-5721,David Brown,DevOps Engineer,Operations,Indeed,Hired,Jakarta,05-20-2023,,,2,$2946,Master Degree,accepted
+APP-10722,CAND-5722,robert thomas,IT Support,Operations,linkedin,interview,jakarta,24/06/2023,20-06-2023,06/24/2023,8, 3781 ,,Accepted
+APP-10723,CAND-5723,EMILY JOHNSON,Data Analyst,Engineering,LinkedIn,interview,Surabaya,23/03/2025,04-04-2025,,1,USD 3174,,Accepted
+APP-10724,CAND-5724,Linda Martin,UI/UX Designer,Data,LinkedIn,Offer,Bandung,2023-03-10,,2023-03-23,3,USD 1394,Master Degree,Rejected
+APP-10725,CAND-5725,Michael Thomas,Software Engineer,Data,Indeed,Offer, Tangerang ,05/02/2023,31-01-2023,02/15/2023,5,USD 3451,bachelor degree,accepted
+APP-10726,CAND-5726,Jessica Taylor,Data Analyst,IT,Jobstreet,interview,jakarta,2024-11-08,2024/11/21,11/24/2024, 9, 1396 ,Master Degree,
+APP-10727,CAND-5727,Michael Johnson,UI/UX Designer,Operations,linkedin,Hired,Bandung,10-06-2023,,,7,USD 4063,,Accepted
+APP-10728,CAND-5728,Anna Martin,QA Engineer,Data,Jobstreet,Offer,Bandung,2025-01-22,,02/10/2025,3,$4466,bachelor degree,Accepted
+APP-10729,CAND-5729,Emily Anderson,IT Support,Engineering,Referral,Rejected,Bekasi,09-21-2024,,09/23/2024, 4,USD 649,Master Degree,Pending
+APP-10730,CAND-5730,Jessica Martin,Project Manager,Data,linkedin, HIRED ,Surabaya,01-16-2024,,01/31/2024,8,$3513,Bachelor Degree,Rejected
+APP-10731,CAND-5731,Sarah Brown,Data Analyst,Operations,linkedin,Offer,Surabaya,2024-06-10,,06/22/2024,5,USD 3127,Master Degree,
+APP-10732,CAND-5732,David Thomas,DevOps Engineer,IT,Jobstreet, HIRED ,Bandng,01-08-2023,31-01-2023,02/11/2023,3, 1919 ,,Accepted
+APP-10733,CAND-5733,Linda Thomas,Business Analyst,Engineering,LinkedIn, HIRED ,Bekasi,2023-04-29,22-05-2023,2023-05-29,9,USD 3398,Bachelor Degree,accepted
+APP-10734,CAND-5734,Emily Thomas,Project Manager,Product,Referral,Hired,Surabaya,06-08-2024,,2024-07-04,8,USD 3921, Bachelor's ,Pending
+APP-10735,CAND-5735,Chris Thomas,IT Support,Operations,Indeed, HIRED ,Bandng,2025-01-09,31-01-2025,,5,USD 1144, Bachelor's ,
+APP-10736,CAND-5736,David White,QA Engineer,Data, JOBSTREET ,interview,Surabaya,12/02/2023,2023/02/25,03/07/2023,4, 3515 ,bachelor degree,Pending
+APP-10737,CAND-5737,Chris Brown,Project Manager,IT, JOBSTREET ,Rejected, Tangerang ,10-02-2023,15-10-2023,2023-10-17, 0, 4501 ,,Rejected
+APP-10738,CAND-5738,Sarah White,Project Manager,Operations,Indeed,Interview,Bandng,04-16-2024,2024/05/10,05/25/2024, 5, 4840 ,,Rejected
+APP-10739,CAND-5739,DAVID BROWN,IT Support,Engineering,linkedin,interview,Surabaya,02/09/2024,22-09-2024,, 1,USD 2472,Master Degree,Rejected
+APP-10740,CAND-5740,Linda Thomas,Business Analyst,Operations,Indeed,interview,Tangerang,10-10-2024,,,1, 907 ,,
+APP-10741,CAND-5741,Linda Martin,Software Engineer,Product,Glints,Offer,Bandung,2024-10-18,2024/11/06,2024-11-17,7,USD 4440, Bachelor's ,Accepted
+APP-10742,CAND-5742,Emily Martin,QA Engineer,Data,Jobstreet,interview,Bekasi,27/07/2023,,08/18/2023,7,USD 1287,Bachelor Degree,
+APP-10743,CAND-5743,David Martin,Software Engineer,IT,linkedin,Applied,Bandung,08/09/2024,01-10-2024,, 7,$3367,Master Degree,Pending
+APP-10744,CAND-5744,Jessica Anderson,Project Manager,Operations,LinkedIn,Applied,Tangerang,02/01/2025,,01/31/2025,4, 3682 ,,Accepted
+APP-10745,CAND-5745,LINDA JOHNSON,Software Engineer,Product,linkedin, HIRED ,Tangerang,2023-07-20,,2023-07-28, 0,$4096,bachelor degree,Pending
+APP-10746,CAND-5746,Linda Brown,UI/UX Designer,IT,LinkedIn,Rejected,Jakarta,28/08/2023,2023/09/21,2023-09-20,8,$1488,Bachelor Degree,accepted
+APP-10747,CAND-5747,anna martin,QA Engineer,Product,LinkedIn,Hired,Bekasi,04-14-2025,2025/05/07,2025-05-21,9, 2111 ,Bachelor Degree,Accepted
+APP-10748,CAND-5748,Linda Taylor,DevOps Engineer,IT,linkedin,interview,Bandung,18/01/2023,,2023-02-02,9,USD 2531,Master Degree,Rejected
+APP-10749,CAND-5749,David Anderson,DevOps Engineer,IT,LinkedIn,Interview,jakarta,25/12/2024,26-12-2024,, 1,USD 585,Bachelor Degree,Rejected
+APP-10750,CAND-5750,Robert Thomas,UI/UX Designer,Product,Referral,Interview,Bekasi,27/04/2023,,05/29/2023, 5, 3091 ,,Accepted
+APP-10751,CAND-5751,Robert Brown,IT Support,IT, JOBSTREET , HIRED ,Tangerang,05-14-2023,2023/05/14,,5, 976 ,,Pending
+APP-10752,CAND-5752,Chris Martin,Data Analyst,IT,LinkedIn,interview,Tangerang,10-01-2023,,2023-10-11, 8,$2300,,Rejected
+APP-10753,CAND-5753,Emily Martin,DevOps Engineer,Operations,linkedin,Hired,Surabaya,13/08/2024,02-09-2024,,7,$4967,Bachelor Degree,Rejected
+APP-10754,CAND-5754,sarah johnson,IT Support,IT,Indeed,Rejected,Surabaya,04-30-2025,2025/05/13,05/11/2025, 10,USD 1628,Bachelor Degree,accepted
+APP-10755,CAND-5755,Chris White,Business Analyst,Engineering,Glints,Interview,Surabaya,2023-02-15,07-03-2023,03/21/2023,5,$1180,bachelor degree,Accepted
+APP-10756,CAND-5756,Linda Taylor,Business Analyst,IT,linkedin,Applied,Bandung,26/02/2023,2023/02/21,2023-03-04,8,$4991,bachelor degree,accepted
+APP-10757,CAND-5757,emily thomas,IT Support,Operations,Referral,Offer,Bandng,03/04/2024,03-04-2024,, 1,USD 1962,,Pending
+APP-10758,CAND-5758,Anna Johnson,Software Engineer,Operations,Jobstreet, HIRED ,Bandng,06-10-2023,,2023-06-29, 4, 1050 ,Bachelor Degree,Rejected
+APP-10759,CAND-5759,Jessica Brown,Business Analyst,Data,Jobstreet, HIRED ,Surabaya,09-21-2023,2023/09/24,2023-10-09,7,USD 605, Bachelor's ,
+APP-10760,CAND-5760,ANNA BROWN,Data Analyst,Operations, JOBSTREET ,Rejected,Jakarta,2023-08-26,2023/09/05,, 5,USD 2522,bachelor degree,
+APP-10761,CAND-5761,Linda Taylor,QA Engineer,Product,Indeed, HIRED ,Bandng,2023-10-06,2023/10/07,2023-10-10,2,USD 537,Master Degree,Rejected
+APP-10762,CAND-5762,Linda Anderson,Data Analyst,Engineering,Referral,Offer, Tangerang ,30/07/2024,,, 2, 4080 , Bachelor's ,Accepted
+APP-10763,CAND-5763,Jessica Brown,Business Analyst,Product,Jobstreet, HIRED ,jakarta,02-26-2023,2023/03/08,,4,$2170,bachelor degree,accepted
+APP-10764,CAND-5764,David Martin,Project Manager,Engineering,Indeed,Applied,Bekasi,2023-03-17,23-03-2023,2023-03-20, 0,$632, Bachelor's ,accepted
+APP-10765,CAND-5765,Anna Thomas,Project Manager,Engineering,Referral,Rejected,Bekasi,09-26-2023,05-10-2023,, 4,$1001,bachelor degree,accepted
+APP-10766,CAND-5766,John Smith,QA Engineer,Data,LinkedIn,Applied,Jakarta,2023-05-09,,, 10, 3282 ,,Rejected
+APP-10767,CAND-5767,Robert Brown,IT Support,Data,LinkedIn, HIRED ,Bandng,05-26-2023,,06/02/2023,4,USD 4708,,accepted
+APP-10768,CAND-5768,SARAH THOMAS,QA Engineer,Operations,Indeed,Applied,Bandng,09-08-2024,,,10,$604, Bachelor's ,Rejected
+APP-10769,CAND-5769,Linda Smith,UI/UX Designer,IT,LinkedIn,interview,Surabaya,2024-01-02,23-01-2024,2024-02-07,4,$1413,Bachelor Degree,Rejected
+APP-10770,CAND-5770,David White,DevOps Engineer,Operations,Referral,Applied,Bekasi,28/08/2023,2023/09/03,09/11/2023,8, 3010 ,Master Degree,Rejected
+APP-10771,CAND-5771,MICHAEL WHITE,Project Manager,IT,LinkedIn, HIRED ,Bandung,24/03/2025,16-04-2025,,6, 554 ,Bachelor Degree,Rejected
+APP-10772,CAND-5772,JESSICA WHITE,IT Support,Data,LinkedIn,Offer,Bekasi,16/03/2024,2024/03/27,,3, 4038 ,Bachelor Degree,accepted
+APP-10773,CAND-5773,Linda Johnson,DevOps Engineer,Data,Jobstreet,Hired,Tangerang,06-11-2024,2024/06/19,, 1, 813 ,bachelor degree,Accepted
+APP-10774,CAND-5774,Sarah Anderson,UI/UX Designer,Engineering,Glints, HIRED , Tangerang ,01-19-2025,2025/02/05,2025-02-08,3,$2121, Bachelor's ,Pending
+APP-10775,CAND-5775,robert johnson,DevOps Engineer,IT,Referral,interview,Tangerang,2023-08-19,22-08-2023,09/05/2023,0,$2419,Master Degree,Rejected
+APP-10776,CAND-5776,David Thomas,QA Engineer,Data,LinkedIn,Interview,Bandung,27/09/2024,2024/10/15,10/28/2024,9, 4617 ,,
+APP-10777,CAND-5777,ANNA WHITE,Project Manager,Data,Indeed,Rejected,Tangerang,2024-08-11,,2024-08-20, 7,$4876,,Accepted
+APP-10778,CAND-5778,MICHAEL SMITH,DevOps Engineer,Engineering,Glints, HIRED ,Jakarta,01-08-2025,2025/01/05,,9, 3149 ,Master Degree,accepted
+APP-10779,CAND-5779,Linda White,Data Analyst,Engineering,Jobstreet,Applied,Tangerang,05/11/2023,16-11-2023,,4,USD 992, Bachelor's ,
+APP-10780,CAND-5780,Jessica White,QA Engineer,Operations,Indeed,interview, Tangerang ,25/02/2023,18-03-2023,03/19/2023, 10,USD 1339,bachelor degree,Accepted
+APP-10781,CAND-5781,Anna Anderson,DevOps Engineer,Data,LinkedIn, HIRED ,Jakarta,19/07/2024,2024/07/29,,8,$1904,bachelor degree,
+APP-10782,CAND-5782,Linda Smith,DevOps Engineer,Data, JOBSTREET ,Interview,Bandung,2023-03-02,11-03-2023,03/23/2023, 6,USD 1726,,accepted
+APP-10783,CAND-5783,sarah martin,IT Support,Operations,LinkedIn,interview,Bandng,16/04/2023,2023/04/30,, 0, 845 ,Bachelor Degree,Pending
+APP-10784,CAND-5784,Sarah Johnson,DevOps Engineer,Operations,Jobstreet,Interview,Tangerang,2024-01-19,,01/15/2024,1,USD 1482, Bachelor's ,
+APP-10785,CAND-5785,David Johnson,Project Manager,Operations,Jobstreet, HIRED , Tangerang ,19/03/2024,06-04-2024,2024-04-06,2,$4037,,Accepted
+APP-10786,CAND-5786,Michael White,Project Manager,Data,linkedin,Hired,Bekasi,02-08-2025,2025/02/09,2025-02-18,2,USD 706, Bachelor's ,accepted
+APP-10787,CAND-5787,Anna Johnson,Data Analyst,Engineering,linkedin,interview,Bekasi,09-27-2024,27-09-2024,, 4, 738 , Bachelor's ,accepted
+APP-10788,CAND-5788,Linda Brown,Business Analyst,Operations,LinkedIn, HIRED ,Bekasi,22/06/2023,10-07-2023,2023-07-20,1,USD 3848,Bachelor Degree,Pending
+APP-10789,CAND-5789,ROBERT TAYLOR,Software Engineer,IT,Indeed,Offer,Bandung,09-17-2024,,2024-09-16, 8,$3046,bachelor degree,Accepted
+APP-10790,CAND-5790,EMILY JOHNSON,IT Support,Engineering, JOBSTREET ,interview,Bandng,2024-03-13,2024/03/18,2024-03-23,10, 813 , Bachelor's ,
+APP-10791,CAND-5791,ANNA THOMAS,Project Manager,IT,Indeed, HIRED ,Bandung,17/02/2023,21-02-2023,,9,USD 2105,Master Degree,accepted
+APP-10792,CAND-5792,DAVID JOHNSON,Project Manager,Engineering,linkedin,Offer,jakarta,08-20-2023,,2023-09-28, 7,$4668, Bachelor's ,Pending
+APP-10793,CAND-5793,Anna Johnson,IT Support,Operations,Referral,Offer,Jakarta,21/04/2025,03-05-2025,2025-05-13, 6,$3307,Bachelor Degree,
+APP-10794,CAND-5794,Anna Thomas,DevOps Engineer,Operations,Jobstreet,Rejected,Bandng,08-12-2023,25-08-2023,2023-08-31, 4,USD 4800, Bachelor's ,Accepted
+APP-10795,CAND-5795,robert thomas,Business Analyst,IT,Jobstreet,Rejected,Surabaya,10-25-2024,17-11-2024,11/18/2024,7,USD 4071, Bachelor's ,Pending
+APP-10796,CAND-5796,David Brown,Business Analyst,Product,Glints,interview,Bekasi,01/04/2024,,, 0, 1264 ,bachelor degree,Rejected
+APP-10797,CAND-5797,Jessica Martin,Data Analyst,Operations,LinkedIn,Offer, Tangerang ,2024-10-26,,,7,$4176,Master Degree,Pending
+APP-10798,CAND-5798,Emily Thomas,Software Engineer,Product,LinkedIn,Applied,Tangerang,2025-02-25,,03/12/2025, 6, 2039 , Bachelor's ,
+APP-10799,CAND-5799,Jessica Johnson,QA Engineer,Data, JOBSTREET ,Interview,Surabaya,09-07-2023,2023/09/08,,1,USD 3717,Master Degree,Pending
+APP-10800,CAND-5800,JOHN MARTIN,Data Analyst,IT, JOBSTREET ,interview,Bekasi,01-05-2023,2023/01/25,2023-01-24,9,USD 1296,,Pending
+APP-10801,CAND-5801,CHRIS ANDERSON,Data Analyst,IT,LinkedIn,Offer,Surabaya,02-02-2025,29-01-2025,01/30/2025,3, 4805 ,,Accepted
+APP-10802,CAND-5802,Anna Martin,QA Engineer,Engineering,Referral,Applied,Surabaya,17/04/2023,,2023-04-25,2, 3930 , Bachelor's ,Pending
+APP-10803,CAND-5803,Anna Johnson,Business Analyst,Data,LinkedIn,Rejected,Tangerang,01-17-2025,2025/02/04,02/12/2025,10, 1081 , Bachelor's ,
+APP-10804,CAND-5804,Robert Smith,Business Analyst,Data,linkedin,interview,Bandng,11/11/2024,24-11-2024,2024-11-27, 4,$4560, Bachelor's ,Accepted
+APP-10805,CAND-5805,Chris Taylor,Data Analyst,Product,Glints,Hired, Tangerang ,01-18-2024,03-02-2024,02/15/2024, 3, 4195 , Bachelor's ,Accepted
+APP-10806,CAND-5806,Michael Brown,Software Engineer,Data,Referral,Rejected,jakarta,17/01/2023,2023/01/23,01/30/2023,5, 3621 ,bachelor degree,Rejected
+APP-10807,CAND-5807,David Brown,Project Manager,Data,linkedin, HIRED ,Bandng,2024-07-16,2024/08/03,08/06/2024, 8, 3111 , Bachelor's ,Pending
+APP-10808,CAND-5808,jessica anderson,Software Engineer,IT,Glints,Rejected,Surabaya,04-02-2024,11-04-2024,04/12/2024,0, 3762 ,,
+APP-10809,CAND-5809,Chris Taylor,Software Engineer,Product,Indeed,Interview,Jakarta,2024-05-18,2024/05/29,05/26/2024,9,$3957,Master Degree,Pending
+APP-10810,CAND-5810,Robert Brown,Project Manager,Data,Glints,Hired, Tangerang ,2023-04-24,2023/04/29,2023-05-14,3,USD 1162, Bachelor's ,Rejected
+APP-10811,CAND-5811,Michael Thomas,QA Engineer,Product,Glints,Interview, Tangerang ,19/11/2024,,11/29/2024, 5, 1183 ,Master Degree,
+APP-10812,CAND-5812,Jessica Martin,Business Analyst,Engineering, JOBSTREET ,Applied,Surabaya,2023-07-08,2023/07/04,,4,USD 1693,Master Degree,Accepted
+APP-10813,CAND-5813,John Taylor,Business Analyst,IT,linkedin,Applied,jakarta,01/07/2024,29-06-2024,2024-07-08,3,USD 4656, Bachelor's ,accepted
+APP-10814,CAND-5814,Chris White,Project Manager,Operations,linkedin, HIRED , Tangerang ,04-16-2025,2025/05/01,05/13/2025,9, 1929 ,Master Degree,Accepted
+APP-10815,CAND-5815,David White,Software Engineer,Engineering, JOBSTREET ,Hired,Tangerang,03/03/2025,,2025-03-04,8,USD 2679,bachelor degree,Pending
+APP-10816,CAND-5816,Michael Anderson,QA Engineer,Operations,Indeed,Interview,jakarta,2023-06-22,,,5, 4266 ,Bachelor Degree,Rejected
+APP-10817,CAND-5817,Anna Anderson,Business Analyst,Product,Indeed,Interview,jakarta,2023-03-28,,,1, 963 , Bachelor's ,
+APP-10818,CAND-5818,Michael Johnson,QA Engineer,Operations,Referral, HIRED ,Jakarta,2024-06-14,2024/06/09,,8, 3293 ,Master Degree,
+APP-10819,CAND-5819,Emily Johnson,Project Manager,Data,linkedin,Hired,Bandung,06-03-2024,2024/06/26,07/04/2024, 10, 3904 ,,
+APP-10820,CAND-5820,Michael Smith,UI/UX Designer,IT,Referral,Interview,Jakarta,2023-02-15,2023/02/22,2023-02-22,7,$4659,Bachelor Degree,
+APP-10821,CAND-5821,Jessica Martin,UI/UX Designer,Product,Indeed,Hired,Tangerang,2024-08-09,,2024-08-20,9,$3058,,Rejected
+APP-10822,CAND-5822,Anna Taylor,Project Manager,Data,Referral,Hired,Bekasi,2023-07-31,2023/08/20,2023-08-18,4, 3921 ,Master Degree,accepted
+APP-10823,CAND-5823,David Brown,DevOps Engineer,Engineering,Jobstreet,interview,Bandng,15/10/2024,2024/10/13,10/18/2024,5, 3009 ,Master Degree,accepted
+APP-10824,CAND-5824,David White,Data Analyst,Engineering,Glints,Rejected,Bandng,07/07/2024,21-07-2024,, 7,$1590, Bachelor's ,
+APP-10825,CAND-5825,ANNA WHITE,Project Manager,Engineering,Glints,Rejected,jakarta,08-14-2024,08-09-2024,09/18/2024,5,$3734,Master Degree,accepted
+APP-10826,CAND-5826,Robert Brown,DevOps Engineer,Engineering,Indeed,interview,Bekasi,04-06-2025,23-04-2025,,5, 3775 , Bachelor's ,Rejected
+APP-10827,CAND-5827,John Thomas,DevOps Engineer,Data, JOBSTREET ,Applied,Bandng,03-28-2023,,2023-04-09, 1,USD 1003,bachelor degree,Accepted
+APP-10828,CAND-5828,JESSICA TAYLOR,Software Engineer,Product,Jobstreet,Rejected,Surabaya,10/02/2023,20-02-2023,02/18/2023,10, 705 ,,accepted
+APP-10829,CAND-5829,John Smith,Project Manager,Product,linkedin,Rejected, Tangerang ,12-28-2024,28-12-2024,2025-01-11, 10,USD 4898,Master Degree,Accepted
+APP-10830,CAND-5830,Emily Brown,UI/UX Designer,IT,Referral,Hired,jakarta,09/04/2023,,2023-04-28, 2,$963,Bachelor Degree,
+APP-10831,CAND-5831,JESSICA SMITH,Business Analyst,Data,LinkedIn,Hired, Tangerang ,03-09-2023,21-03-2023,03/29/2023,1,$1332,bachelor degree,Accepted
+APP-10832,CAND-5832,Robert Johnson,DevOps Engineer,Product,Indeed,Interview,Surabaya,10-28-2023,2023/11/21,,2,$1013,bachelor degree,accepted
+APP-10833,CAND-5833,Emily Smith,DevOps Engineer,Engineering,Indeed,Rejected,Bandng,08-31-2024,2024/09/06,09/05/2024,9, 3076 ,Master Degree,Pending
+APP-10834,CAND-5834,MICHAEL TAYLOR,Data Analyst,Data, JOBSTREET ,Interview,jakarta,2025-02-09,2025/02/04,,7,$4355,bachelor degree,
+APP-10835,CAND-5835,EMILY JOHNSON,Data Analyst,Product,Referral,Rejected,Bandung,06/03/2023,26-03-2023,,6,USD 1675,bachelor degree,Pending
+APP-10836,CAND-5836,Michael Smith,DevOps Engineer,Product,Glints,Hired,Bekasi,12-02-2023,2023/12/14,2023-12-28, 6,$1298,,Pending
+APP-10837,CAND-5837,MICHAEL BROWN,Data Analyst,Product,linkedin,Interview,jakarta,08-05-2024,13-08-2024,2024-08-21,4,$2794,bachelor degree,Accepted
+APP-10838,CAND-5838,Jessica Anderson,UI/UX Designer,Data,Referral,Rejected,Surabaya,08/04/2025,2025/04/25,05/05/2025, 8,USD 4829,Bachelor Degree,Accepted
+APP-10839,CAND-5839,jessica johnson,Business Analyst,Product,Referral,Hired,Bandng,10-10-2023,2023/10/07,2023-10-20, 8,$3443,bachelor degree,Rejected
+APP-10840,CAND-5840,Robert Smith,IT Support,IT,linkedin,Interview,Jakarta,02-16-2024,2024/02/25,, 9,USD 1046,Bachelor Degree,accepted
+APP-10841,CAND-5841,Jessica Thomas,Business Analyst,Product,Referral,Applied,Bandng,2023-05-26,04-06-2023,06/06/2023,0, 855 ,,Pending
+APP-10842,CAND-5842,Anna Martin,QA Engineer,Product,linkedin,Interview,Surabaya,19/04/2025,,2025-05-13,8, 1108 ,Master Degree,accepted
+APP-10843,CAND-5843,Michael White,UI/UX Designer,Engineering,linkedin,Rejected,Jakarta,20/05/2024,,2024-06-15, 0, 2494 ,Bachelor Degree,accepted
+APP-10844,CAND-5844,Emily Brown,UI/UX Designer,Operations,LinkedIn,Interview,Tangerang,30/09/2024,11-10-2024,2024-10-26,4,USD 865,bachelor degree,Rejected
+APP-10845,CAND-5845,Linda Thomas,QA Engineer,Operations,Jobstreet,Applied,Bekasi,10-28-2024,2024/11/04,11/04/2024, 7,USD 4597,,Pending
+APP-10846,CAND-5846,David Anderson,Business Analyst,Operations,Referral, HIRED ,Bandung,09/02/2023,2023/02/20,02/22/2023,6, 2366 ,Master Degree,Accepted
+APP-10847,CAND-5847,Chris Martin,UI/UX Designer,Operations,linkedin,Interview, Tangerang ,12-14-2023,24-12-2023,01/01/2024,4,USD 3025, Bachelor's ,accepted
+APP-10848,CAND-5848,Michael Brown,Data Analyst,Product,Referral,interview,Bekasi,16/09/2024,,,8, 4659 ,,
+APP-10849,CAND-5849,ROBERT ANDERSON,Data Analyst,Operations,Jobstreet,Applied,jakarta,2023-09-03,2023/08/29,,9, 4673 , Bachelor's ,Rejected
+APP-10850,CAND-5850,Chris Thomas,Project Manager,IT,Glints,Offer,Jakarta,2023-01-18,13-01-2023,01/18/2023,1,USD 2434,Master Degree,Pending
+APP-10851,CAND-5851,Jessica White,IT Support,Data,Glints,Offer,Tangerang,2024-12-11,,, 9,$3985,bachelor degree,Accepted
+APP-10852,CAND-5852,Sarah Brown,Data Analyst,IT,Indeed,Rejected,Bandung,07-29-2023,2023/08/16,,10, 1404 , Bachelor's ,accepted
+APP-10853,CAND-5853,Emily Anderson,Business Analyst,Product,LinkedIn,Interview,jakarta,02-03-2025,,, 5,$806,bachelor degree,Rejected
+APP-10854,CAND-5854,Emily Thomas,Business Analyst,Engineering, JOBSTREET ,Offer,Bandng,01-20-2023,2023/02/09,, 0,USD 3460,bachelor degree,Pending
+APP-10855,CAND-5855,John Brown,IT Support,IT,Jobstreet,Rejected,Jakarta,04-24-2025,2025/05/01,05/12/2025,5,$522,Bachelor Degree,accepted
+APP-10856,CAND-5856,MICHAEL ANDERSON,Data Analyst,Product,Glints,interview,Jakarta,01/03/2024,,, 10, 2892 ,Master Degree,
+APP-10857,CAND-5857,Chris Johnson,IT Support,Engineering,Glints, HIRED ,Bandung,19/09/2023,,,2, 2777 ,Bachelor Degree,Pending
+APP-10858,CAND-5858,Chris Anderson,Data Analyst,IT,LinkedIn, HIRED , Tangerang ,06/10/2023,,09/30/2023,9,USD 2070,Master Degree,Accepted
+APP-10859,CAND-5859,Chris Martin,Software Engineer,Engineering,Jobstreet,Offer, Tangerang ,02/11/2024,2024/11/03,,4,USD 3284,bachelor degree,Accepted
+APP-10860,CAND-5860,Sarah Smith,UI/UX Designer,Data,Indeed,Hired,Tangerang,30/04/2024,,, 4, 504 ,Bachelor Degree,
+APP-10861,CAND-5861,DAVID WHITE,Project Manager,Product, JOBSTREET ,Applied,Surabaya,05/03/2024,,04/08/2024,2, 1677 , Bachelor's ,accepted
+APP-10862,CAND-5862,Jessica Anderson,Data Analyst,Data,Indeed,Offer,Bandng,2024-03-13,,, 0,$3759, Bachelor's ,Rejected
+APP-10863,CAND-5863,jessica smith,Software Engineer,Operations,linkedin,Offer,Bandung,2023-10-31,,11/22/2023, 5,USD 4453,Bachelor Degree,accepted
+APP-10864,CAND-5864,Michael Brown,DevOps Engineer,Operations,Jobstreet,Interview,Bandng,2023-06-21,2023/07/11,07/26/2023,4,$4041,bachelor degree,
+APP-10865,CAND-5865,sarah white,QA Engineer,Engineering,linkedin,Interview,Tangerang,2023-01-22,05-02-2023,02/16/2023, 3,USD 1317,,Pending
+APP-10866,CAND-5866,CHRIS MARTIN,DevOps Engineer,Operations,linkedin,Applied,Bekasi,2025-04-18,,,5,USD 1500,bachelor degree,Accepted
+APP-10867,CAND-5867,Anna Anderson,DevOps Engineer,Data, JOBSTREET ,Rejected,Tangerang,06-17-2024,2024/06/12,,4,$1742,Bachelor Degree,Rejected
+APP-10868,CAND-5868,Michael Taylor,Data Analyst,Product,LinkedIn,Applied,Bandung,03-21-2025,2025/03/30,,10,USD 3513, Bachelor's ,Rejected
+APP-10869,CAND-5869,Michael Smith,UI/UX Designer,Data,linkedin,Hired, Tangerang ,06/04/2025,2025/04/04,2025-04-13,9,$2661,Bachelor Degree,
+APP-10870,CAND-5870,michael johnson,Software Engineer,IT,Glints,Offer,Tangerang,2023-11-24,12-12-2023,12/10/2023,5, 4927 , Bachelor's ,accepted
+APP-10871,CAND-5871,Emily White,IT Support,Operations,linkedin,Interview, Tangerang ,2023-10-21,25-10-2023,,9,$4983,Master Degree,Pending
+APP-10872,CAND-5872,Anna Taylor,Business Analyst,Operations,Jobstreet, HIRED ,jakarta,2024-04-15,,2024-04-25,5,USD 2320,,Accepted
+APP-10873,CAND-5873,John Brown,QA Engineer,Operations,Jobstreet, HIRED ,Surabaya,12-03-2023,,12/08/2023,10,$2863, Bachelor's ,Accepted
+APP-10874,CAND-5874,MICHAEL BROWN,Software Engineer,Operations, JOBSTREET ,Interview,jakarta,17/05/2024,,05/30/2024, 4,USD 3993,Master Degree,Rejected
+APP-10875,CAND-5875,Chris Thomas,Data Analyst,Engineering,linkedin,Applied,Bekasi,11/04/2025,06-04-2025,04/15/2025, 8,$2930,bachelor degree,
+APP-10876,CAND-5876,Michael Johnson,IT Support,Operations, JOBSTREET ,Interview,Surabaya,2024-07-30,2024/08/15,,6, 1329 ,Master Degree,Accepted
+APP-10877,CAND-5877,John Smith,Project Manager,Data,Jobstreet,interview,Surabaya,11-01-2024,2024/11/17,11/30/2024,3,$3854,,Accepted
+APP-10878,CAND-5878,Michael Anderson,Project Manager,Operations,Jobstreet,Offer,Surabaya,10-28-2024,2024/11/19,11/19/2024, 0,USD 2674,bachelor degree,Accepted
+APP-10879,CAND-5879,JESSICA SMITH,UI/UX Designer,Engineering,Referral, HIRED , Tangerang ,05-17-2024,09-06-2024,06/19/2024,9,$2490,,Pending
+APP-10880,CAND-5880,Michael White,QA Engineer,Data,Jobstreet,Applied,jakarta,03-18-2025,2025/04/05,2025-04-16,0,USD 2130, Bachelor's ,Rejected
+APP-10881,CAND-5881,Michael Thomas,IT Support,Operations,Referral,Rejected, Tangerang ,2024-01-03,31-12-2023,01/06/2024, 6, 3673 ,Master Degree,accepted
+APP-10882,CAND-5882,JESSICA TAYLOR,DevOps Engineer,Operations,Indeed,Interview,Jakarta,2023-04-07,2023/04/24,2023-04-23,2, 2514 ,bachelor degree,accepted
+APP-10883,CAND-5883,Jessica Johnson,QA Engineer,Operations, JOBSTREET ,interview,jakarta,31/07/2023,,08/28/2023,3,$1110,bachelor degree,Rejected
+APP-10884,CAND-5884,Michael Smith,IT Support,Operations,LinkedIn,Offer,Bandung,2023-02-05,20-02-2023,2023-02-28,6,$620,Master Degree,
+APP-10885,CAND-5885,CHRIS MARTIN,QA Engineer,Product,Glints,interview,Surabaya,2024-10-05,,2024-11-02,3, 2864 ,Master Degree,Accepted
+APP-10886,CAND-5886,Jessica White,QA Engineer,IT,Jobstreet,Applied, Tangerang ,2023-02-02,,03/05/2023,8, 3721 ,Bachelor Degree,Rejected
+APP-10887,CAND-5887,JOHN JOHNSON,IT Support,Data,Jobstreet,Applied,Jakarta,02/12/2023,2023/12/09,,5,$3410, Bachelor's ,accepted
+APP-10888,CAND-5888,John Thomas,QA Engineer,Data,linkedin,Interview,Bandng,09-22-2023,,10/12/2023, 3,$2259,Bachelor Degree,Accepted
+APP-10889,CAND-5889,david white,UI/UX Designer,IT,Indeed,Interview,Jakarta,14/02/2023,,,5,$696, Bachelor's ,Pending
+APP-10890,CAND-5890,Chris Thomas,UI/UX Designer,Engineering,Indeed,Rejected,Tangerang,04/11/2024,2024/11/07,2024-11-05,5,USD 2293, Bachelor's ,Pending
+APP-10891,CAND-5891,anna martin,IT Support,Operations, JOBSTREET ,Hired,Jakarta,2023-07-21,26-07-2023,2023-08-05,3,USD 4728,Master Degree,
+APP-10892,CAND-5892,John Taylor,Project Manager,Product,LinkedIn,Interview,Surabaya,20/06/2023,2023/06/28,07/12/2023, 9,USD 3290,,Rejected
+APP-10893,CAND-5893,David Smith,IT Support,IT,Glints,interview,Bandng,03/03/2025,,03/14/2025,4,$3001,,Accepted
+APP-10894,CAND-5894,Chris Brown,IT Support,Product, JOBSTREET ,Offer,Tangerang,01-04-2025,19-01-2025,,9,USD 4515,Master Degree,Accepted
+APP-10895,CAND-5895,ANNA SMITH,Data Analyst,Engineering, JOBSTREET ,Applied,Bekasi,06-14-2024,,,10, 1394 ,Bachelor Degree,Pending
+APP-10896,CAND-5896,David Anderson,Project Manager,Data,linkedin,Interview,Surabaya,02-12-2025,,2025-02-16, 5,USD 4094,Master Degree,
+APP-10897,CAND-5897,Linda Smith,IT Support,Operations,Jobstreet,interview,jakarta,06/06/2023,,06/22/2023,10,USD 3695,bachelor degree,accepted
+APP-10898,CAND-5898,EMILY THOMAS,DevOps Engineer,Data, JOBSTREET ,Interview,Tangerang,2024-08-16,,,5, 3941 ,bachelor degree,Rejected
+APP-10899,CAND-5899,Chris Anderson,IT Support,Product,LinkedIn,Hired,Bandng,01-31-2025,,,1,$1726,bachelor degree,Pending
+APP-10900,CAND-5900,Chris Smith,IT Support,Data,LinkedIn,Interview,Bekasi,04-21-2025,,05/06/2025,10,USD 2914,bachelor degree,
+APP-10901,CAND-5901,Anna Martin,Data Analyst,Engineering, JOBSTREET ,Interview, Tangerang ,26/03/2024,19-04-2024,2024-04-19,0, 2631 ,bachelor degree,Pending
+APP-10902,CAND-5902,David White,UI/UX Designer,Engineering,Indeed,Rejected,Tangerang,11-19-2024,02-12-2024,2024-11-30,4,USD 4351,bachelor degree,Pending
+APP-10903,CAND-5903,Linda Smith,Software Engineer,IT,Jobstreet,Interview, Tangerang ,05-26-2024,13-06-2024,2024-06-25,2,USD 1374,Master Degree,
+APP-10904,CAND-5904,Chris Anderson,Project Manager,IT,Referral,Offer,Tangerang,08/02/2024,,02/15/2024, 8, 3743 ,Master Degree,Rejected
+APP-10905,CAND-5905,Anna Smith,Software Engineer,Data,linkedin,interview,Tangerang,2024-01-29,2024/02/01,02/01/2024,10,$2411,,Accepted
+APP-10906,CAND-5906,John Johnson,IT Support,Engineering,linkedin,Offer,Bandung,03-29-2025,2025/03/30,,5, 952 ,Bachelor Degree,Pending
+APP-10907,CAND-5907,Linda Johnson,DevOps Engineer,Engineering,Glints,interview,Bekasi,12/01/2025,,,2,USD 4887,,Accepted
+APP-10908,CAND-5908,Robert White,UI/UX Designer,IT,LinkedIn,Rejected,Bekasi,04-04-2023,,2023-04-24,8,USD 1931,Master Degree,
+APP-10909,CAND-5909,David Thomas,IT Support,IT,linkedin,interview,jakarta,03-03-2025,16-03-2025,2025-03-26, 0,USD 3124,Master Degree,
+APP-10910,CAND-5910,David White,Software Engineer,IT, JOBSTREET ,interview,jakarta,05-17-2024,22-05-2024,2024-05-21,6,USD 4940,Bachelor Degree,accepted
+APP-10911,CAND-5911,DAVID ANDERSON,Project Manager,Operations,Indeed,Offer,Bekasi,18/04/2023,2023/04/18,2023-04-27,7,$4760,,Pending
+APP-10912,CAND-5912,Linda Martin,QA Engineer,Product,Referral,Rejected,Surabaya,29/03/2023,,,9, 3060 ,Master Degree,accepted
+APP-10913,CAND-5913,David Martin,Software Engineer,Product,Glints,Hired,Tangerang,08-30-2023,09-09-2023,2023-09-14,2,$939,bachelor degree,Pending
+APP-10914,CAND-5914,Sarah Brown,DevOps Engineer,IT, JOBSTREET ,interview,Surabaya,03/03/2025,,,3,$4911,bachelor degree,Rejected
+APP-10915,CAND-5915,JESSICA TAYLOR,QA Engineer,IT, JOBSTREET ,Interview, Tangerang ,13/02/2025,10-02-2025,,4,USD 1702,,
+APP-10916,CAND-5916,Jessica Taylor,DevOps Engineer,IT,Jobstreet,Rejected,Tangerang,05/02/2024,2024/02/17,02/15/2024, 6,USD 3542,,Accepted
+APP-10917,CAND-5917,linda smith,Business Analyst,Engineering,Indeed,Offer,Bandng,08-02-2023,2023/08/24,08/21/2023,3, 4513 ,,Pending
+APP-10918,CAND-5918,Michael Martin,DevOps Engineer,Product, JOBSTREET , HIRED ,jakarta,23/01/2024,2024/02/05,02/04/2024,8, 4596 , Bachelor's ,Pending
+APP-10919,CAND-5919,LINDA WHITE,IT Support,Data,LinkedIn,Hired, Tangerang ,10-15-2024,2024/10/30,,0, 1307 ,Bachelor Degree,Pending
+APP-10920,CAND-5920,LINDA THOMAS,QA Engineer,Engineering,Indeed, HIRED , Tangerang ,08-25-2024,2024/09/19,09/18/2024,10,$4283, Bachelor's ,Accepted
+APP-10921,CAND-5921,David Brown,Project Manager,IT,Jobstreet, HIRED ,jakarta,09-01-2023,,09/30/2023, 4,$4085,Master Degree,accepted
+APP-10922,CAND-5922,David Johnson,Data Analyst,Product, JOBSTREET ,Interview,Bekasi,2024-01-05,,02/07/2024,0,$2001,bachelor degree,Rejected
+APP-10923,CAND-5923,Anna Taylor,Project Manager,Operations,linkedin,Rejected,Jakarta,12/02/2023,,, 3, 3404 ,bachelor degree,Pending
+APP-10924,CAND-5924,John Johnson,IT Support,Engineering,LinkedIn, HIRED ,Bekasi,2024-01-09,28-01-2024,02/03/2024,5,USD 1869,,Pending
+APP-10925,CAND-5925,Anna Smith,Business Analyst,IT,Indeed, HIRED ,Surabaya,30/10/2024,29-10-2024,2024-11-05,0, 2755 ,Master Degree,accepted
+APP-10926,CAND-5926,ANNA WHITE,Data Analyst,Engineering,Jobstreet,Applied,Bekasi,12/03/2025,,,10,USD 2550,bachelor degree,
+APP-10927,CAND-5927,Michael Smith,Data Analyst,Operations,linkedin,Applied, Tangerang ,28/03/2025,31-03-2025,03/31/2025, 3, 1962 ,Master Degree,Rejected
+APP-10928,CAND-5928,John Martin,Project Manager,Data,Indeed,Hired, Tangerang ,2023-01-08,08-01-2023,2023-01-15, 9,$2449,Bachelor Degree,
+APP-10929,CAND-5929,David Anderson,IT Support,Product,Jobstreet, HIRED ,Jakarta,07-10-2024,,,8,USD 3535,,Accepted
+APP-10930,CAND-5930,Michael Martin,Data Analyst,Product,Jobstreet,Offer, Tangerang ,04-19-2025,,2025-05-03,4,USD 4076,Master Degree,accepted
+APP-10931,CAND-5931,michael taylor,Data Analyst,Product,LinkedIn,interview,Bandung,2024-06-19,2024/07/08,07/22/2024,6,$2557,Bachelor Degree,Accepted
+APP-10932,CAND-5932,John Martin,Project Manager,Data,LinkedIn,interview,Bekasi,2024-07-28,,, 1,$4997, Bachelor's ,Accepted
+APP-10933,CAND-5933,CHRIS SMITH,QA Engineer,Product,Referral,interview,Bandng,17/10/2024,12-10-2024,,4,USD 2625,Master Degree,Accepted
+APP-10934,CAND-5934,Anna Taylor,Project Manager,Operations,Jobstreet,Applied,Bandng,09-20-2024,03-10-2024,10/12/2024, 2,$4252,Master Degree,Rejected
+APP-10935,CAND-5935,Emily Martin,DevOps Engineer,Data, JOBSTREET ,Applied,Bekasi,03-08-2025,2025/03/16,2025-03-26, 7,$4925,,Accepted
+APP-10936,CAND-5936,david smith,UI/UX Designer,Operations,Jobstreet,Offer,Surabaya,2025-01-27,2025/02/14,02/19/2025, 4, 1527 ,,Accepted
+APP-10937,CAND-5937,Linda White,Business Analyst,Data, JOBSTREET ,Interview,jakarta,01-12-2024,04-02-2024,,7,$2142,Bachelor Degree,
+APP-10938,CAND-5938,Chris Anderson,Project Manager,IT,linkedin, HIRED ,Jakarta,20/06/2023,2023/07/05,, 2, 1715 ,bachelor degree,
+APP-10939,CAND-5939,Robert Taylor,Data Analyst,IT,Glints,Interview,Surabaya,2023-09-25,20-09-2023,, 10, 2230 ,Bachelor Degree,Rejected
+APP-10940,CAND-5940,Linda Taylor,Project Manager,Engineering,linkedin,interview,Bandung,07/07/2024,09-07-2024,2024-07-13, 10, 4603 ,Master Degree,Pending
+APP-10941,CAND-5941,robert martin,IT Support,Operations,Jobstreet,Offer,Bandung,02-17-2024,27-02-2024,02/28/2024,5,$1434,Master Degree,Rejected
+APP-10942,CAND-5942,Robert Smith,Data Analyst,Product,Indeed,interview,Jakarta,17/01/2025,27-01-2025,01/25/2025, 5,$2273, Bachelor's ,Rejected
+APP-10943,CAND-5943,EMILY TAYLOR,QA Engineer,Data,LinkedIn,Rejected,Surabaya,04-03-2024,2024/04/25,2024-04-26,2, 4377 ,Master Degree,Rejected
+APP-10944,CAND-5944,Emily Taylor,DevOps Engineer,IT,Indeed,Hired,jakarta,2024-12-14,12-12-2024,,5, 1861 ,Master Degree,
+APP-10945,CAND-5945,MICHAEL ANDERSON,QA Engineer,Operations,linkedin,interview, Tangerang ,10-04-2023,2023/10/24,,8,USD 4098,Master Degree,Accepted
+APP-10946,CAND-5946,Chris Smith,QA Engineer,IT,Indeed,Interview,jakarta,06/07/2024,24-07-2024,2024-07-25,10,$1285, Bachelor's ,accepted
+APP-10947,CAND-5947,Sarah White,Software Engineer,Data,Indeed,Rejected,Bandung,13/12/2023,,12/24/2023,1, 1439 , Bachelor's ,
+APP-10948,CAND-5948,Robert Martin,IT Support,Engineering,LinkedIn, HIRED ,jakarta,04-23-2024,2024/05/17,2024-05-17,1, 1362 ,Master Degree,
+APP-10949,CAND-5949,sarah anderson,QA Engineer,Data, JOBSTREET ,Hired, Tangerang ,16/03/2025,,,1, 1524 ,Master Degree,
+APP-10950,CAND-5950,EMILY WHITE,DevOps Engineer,Product,Glints, HIRED ,Jakarta,03-17-2023,,03/23/2023,10, 915 ,Bachelor Degree,Pending
+APP-10951,CAND-5951,JESSICA SMITH,Data Analyst,IT,Glints, HIRED ,Tangerang,02-07-2024,25-02-2024,2024-03-08,4,$3335,bachelor degree,Rejected
+APP-10952,CAND-5952,Emily White,UI/UX Designer,Engineering, JOBSTREET ,Applied,jakarta,21/05/2024,2024/06/04,06/04/2024,10,$859,Master Degree,Pending
+APP-10953,CAND-5953,Anna White,IT Support,IT,Indeed,Applied,Bandng,15/09/2023,2023/09/22,, 5,USD 2863,,Rejected
+APP-10954,CAND-5954,David Smith,Business Analyst,Engineering,Glints, HIRED , Tangerang ,2023-04-22,2023/05/12,05/20/2023,5,$4713,,accepted
+APP-10955,CAND-5955,Linda White,Project Manager,Operations,linkedin,Interview,Tangerang,11-13-2024,2024/11/28,11/26/2024,6,USD 1513,,Rejected
+APP-10956,CAND-5956,Michael Thomas,IT Support,Engineering,LinkedIn,Offer, Tangerang ,2023-04-15,2023/04/12,2023-04-24, 1, 577 ,bachelor degree,Pending
+APP-10957,CAND-5957,Sarah Smith,Project Manager,Product,Glints,Offer,Tangerang,15/11/2023,2023/11/30,2023-12-06,8,$1082,,accepted
+APP-10958,CAND-5958,Emily Anderson,DevOps Engineer,IT,Referral,Offer,Jakarta,23/03/2025,24-03-2025,,9,$515,,Pending
+APP-10959,CAND-5959,Robert Anderson,IT Support,Operations,LinkedIn,interview, Tangerang ,17/03/2025,,04/11/2025,5, 3790 ,Bachelor Degree,Rejected
+APP-10960,CAND-5960,ROBERT BROWN,IT Support,Engineering, JOBSTREET ,Rejected,Tangerang,2025-01-21,2025/01/19,01/22/2025, 7, 1350 ,bachelor degree,Rejected
+APP-10961,CAND-5961,John Taylor,QA Engineer,IT, JOBSTREET ,interview,Jakarta,28/03/2023,,,9,USD 1342,Master Degree,Pending
+APP-10962,CAND-5962,DAVID SMITH,Data Analyst,IT,Jobstreet,Applied,jakarta,2024-09-11,15-09-2024,09/25/2024,9, 2335 , Bachelor's ,
+APP-10963,CAND-5963,Linda Brown,Project Manager,Engineering,Referral,interview,Bandung,18/07/2023,21-07-2023,2023-07-19,6,$3067,,Pending
+APP-10964,CAND-5964,Emily Smith,Data Analyst,Data,LinkedIn,Hired,Bekasi,29/08/2023,,09/11/2023,10,USD 762,,Accepted
+APP-10965,CAND-5965,Linda Thomas,QA Engineer,Data,Indeed, HIRED ,Bandng,06-29-2024,2024/07/10,07/14/2024,0,USD 3282,Bachelor Degree,
+APP-10966,CAND-5966,Emily Anderson,QA Engineer,Data,linkedin, HIRED ,Bandung,2025-03-19,27-03-2025,,1, 4601 ,bachelor degree,
+APP-10967,CAND-5967,SARAH MARTIN,DevOps Engineer,IT,linkedin, HIRED , Tangerang ,12-26-2024,2025/01/17,01/18/2025,9,USD 2027,,Rejected
+APP-10968,CAND-5968,Emily Johnson,Business Analyst,Operations,linkedin,interview,Bekasi,29/08/2024,30-08-2024,, 5,$2565,Bachelor Degree,Rejected
+APP-10969,CAND-5969,JOHN WHITE,IT Support,Operations,Jobstreet,Hired,Bandng,01-02-2024,2024/01/27,01/30/2024, 5,$1079,bachelor degree,
+APP-10970,CAND-5970,Emily White,Software Engineer,Product, JOBSTREET ,Applied,Tangerang,23/03/2023,06-04-2023,, 10,$4668,Bachelor Degree,Pending
+APP-10971,CAND-5971,Linda Brown,UI/UX Designer,Operations,linkedin,Hired,Bandung,06/05/2024,2024/05/13,,1, 2982 ,,Accepted
+APP-10972,CAND-5972,Linda Brown,Data Analyst,Product, JOBSTREET ,interview,Tangerang,15/02/2024,,,3, 2663 ,bachelor degree,Pending
+APP-10973,CAND-5973,DAVID JOHNSON,UI/UX Designer,IT,Referral,interview,jakarta,06-21-2023,,06/28/2023,4,$4948, Bachelor's ,Accepted
+APP-10974,CAND-5974,anna smith,UI/UX Designer,Engineering,Indeed,Hired,Tangerang,08-17-2024,,09/12/2024,3, 3165 ,,Accepted
+APP-10975,CAND-5975,Linda White,UI/UX Designer,Data,linkedin,Applied,Bandung,07-21-2023,2023/07/25,,3,USD 985,,Pending
+APP-10976,CAND-5976,Robert Anderson,DevOps Engineer,Product,linkedin,Rejected,Jakarta,17/03/2025,15-03-2025,03/24/2025,4,USD 1122,Bachelor Degree,Pending
+APP-10977,CAND-5977,Jessica White,IT Support,IT, JOBSTREET ,interview,Surabaya,03-24-2023,22-03-2023,04/02/2023,8,USD 2542,bachelor degree,
+APP-10978,CAND-5978,Michael Martin,Business Analyst,IT,Indeed,Interview,Surabaya,2024-11-30,16-12-2024,2024-12-14, 5,USD 749,Master Degree,Pending
+APP-10979,CAND-5979,john taylor,UI/UX Designer,Operations,Glints,interview,jakarta,29/01/2023,30-01-2023,,0,USD 2207,,Accepted
+APP-10980,CAND-5980,Robert Martin,QA Engineer,IT, JOBSTREET ,Applied,Surabaya,03-19-2025,,03/21/2025,10, 739 , Bachelor's ,
+APP-10981,CAND-5981,michael brown,Business Analyst,Product, JOBSTREET ,Interview,Bandung,2023-08-01,2023/08/01,2023-08-12, 0,USD 4426,Bachelor Degree,Accepted
+APP-10982,CAND-5982,Chris Thomas,DevOps Engineer,Operations,Jobstreet,Applied, Tangerang ,11/02/2023,,2023-03-17, 4,$2015,bachelor degree,Pending
+APP-10983,CAND-5983,Michael Brown,IT Support,Operations,Jobstreet,Offer,Tangerang,2025-02-15,10-02-2025,2025-02-19,7,USD 1560,bachelor degree,Accepted
+APP-10984,CAND-5984,Linda Smith,QA Engineer,Data,LinkedIn,Interview,Tangerang,19/11/2023,2023/11/15,2023-11-22,0,$2197, Bachelor's ,Rejected
+APP-10985,CAND-5985,LINDA ANDERSON,QA Engineer,Data,linkedin, HIRED ,Jakarta,05/06/2024,18-06-2024,2024-06-23, 8,$3775, Bachelor's ,Accepted
+APP-10986,CAND-5986,David White,IT Support,Data,Glints,Interview,Tangerang,06-21-2023,,,10,$1905,Master Degree,accepted
+APP-10987,CAND-5987,Sarah Johnson,Project Manager,Operations,LinkedIn, HIRED ,Bekasi,2025-03-26,21-03-2025,03/19/2025, 9,USD 2280,bachelor degree,accepted
+APP-10988,CAND-5988,CHRIS TAYLOR,Data Analyst,Product,LinkedIn,interview, Tangerang ,04-26-2024,2024/05/07,, 8,USD 4520,Master Degree,Rejected
+APP-10989,CAND-5989,Linda Smith,Software Engineer,Data,Referral,Hired, Tangerang ,05-11-2023,2023/05/22,2023-06-02, 5,USD 2777,bachelor degree,Pending
+APP-10990,CAND-5990,John Taylor,Project Manager,IT,Jobstreet,Offer,Tangerang,28/06/2024,30-06-2024,2024-07-04,8, 2253 ,bachelor degree,accepted
+APP-10991,CAND-5991,Robert Thomas,UI/UX Designer,Product,Jobstreet,Hired,jakarta,2023-09-26,,2023-10-17,1,$3437, Bachelor's ,accepted
+APP-10992,CAND-5992,David Anderson,Project Manager,Engineering, JOBSTREET ,Rejected,Bandung,2023-06-14,20-06-2023,, 2,$582, Bachelor's ,
+APP-10993,CAND-5993,Linda Anderson,UI/UX Designer,Engineering, JOBSTREET , HIRED , Tangerang ,09/12/2024,09-12-2024,12/23/2024,8,USD 1829, Bachelor's ,Pending
+APP-10994,CAND-5994,Sarah Brown,UI/UX Designer,Product,Indeed, HIRED ,Jakarta,22/04/2025,,2025-05-19, 8,$4866,Master Degree,Rejected
+APP-10995,CAND-5995,Emily Thomas,Software Engineer,Engineering,linkedin,Offer,Bekasi,2023-04-22,2023/04/17,2023-04-27,5, 4207 ,Bachelor Degree,Pending
+APP-10996,CAND-5996,ANNA SMITH,Project Manager,Data,Glints,Hired,Surabaya,2024-11-16,,,2,USD 3672,,
+APP-10997,CAND-5997,Michael White,UI/UX Designer,Engineering,Jobstreet,Rejected,Bekasi,15/04/2023,2023/04/29,2023-05-03,6, 4059 ,Master Degree,Accepted
+APP-10998,CAND-5998,Linda Johnson,Data Analyst,Engineering,linkedin, HIRED ,Bekasi,06/01/2023,07-01-2023,2023-01-13,8, 3018 ,bachelor degree,accepted
+APP-10999,CAND-5999,Jessica White,DevOps Engineer,Engineering,Referral,Applied,Surabaya,10/01/2024,13-01-2024,, 2, 990 ,,Accepted
